@@ -1,0 +1,23 @@
+{
+  "policy": "Strict preservation of supplied research data; no invented medical facts.",
+  "herb_count": 30,
+  "symptom_category_count": 8,
+  "symptom_count": 17,
+  "question_groups": [
+    "vague_digestive_pain",
+    "vague_cough"
+  ],
+  "lifestyle_recommendation_count": 8,
+  "herbs_with_empty_incompatible_combinations": 27,
+  "data_changes": [
+    "Renamed Herbs.json -> herbs.json",
+    "Renamed symptoms.md -> symptoms.json",
+    "Renamed lifestyles.json -> lifestyle.json",
+    "Added schema.json derived only from existing JSON structure",
+    "Added source_reference.md as an audit document"
+  ],
+  "medical_content_added": false,
+  "missing_content_filled": false,
+  "external_research_used_to_fill_medical_fields": false,
+  "note": "The package intentionally preserves empty/incomplete fields instead of guessing. Official AYUSH resources were used only as provenance context."
+}

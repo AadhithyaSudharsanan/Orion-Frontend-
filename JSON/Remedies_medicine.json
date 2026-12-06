@@ -1,0 +1,502 @@
+[
+  {
+    "Herb": "Shatavari, Triphala, Ashwagandha",
+    "Remedies": "Jeera-coriander-boiled water (sip warm) after meals for digestion.",
+    "Medicine": "Shatavari, Triphala, Ashwagandha"
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "Remedies": "Practice gentle breathing (Anulom Vilom/alternate nostril) for 5–10 minutes daily.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.",
+    "Medicine": "Haritaki, Licorice (Yashtimadhu)"
+  },
+  {
+    "Herb": "Turmeric, Kutki",
+    "Remedies": "Ashwagandha milk (if appropriate) as a tonic for chronic fatigue (use under guidance).",
+    "Medicine": "Turmeric, Kutki"
+  },
+  {
+    "Herb": "Ginger, Khadira",
+    "Remedies": "Warm ginger-tulsi-honey decoction thrice daily for cough.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Ginger, Khadira"
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu), Ginger",
+    "Remedies": "Fresh ginger and lemon water before meals; avoid cold/raw foods.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.",
+    "Medicine": "Licorice (Yashtimadhu), Ginger"
+  },
+  {
+    "Herb": "Arjuna, Manjistha, Licorice (Yashtimadhu)",
+    "Remedies": "Warm sesame oil head massage (Shiroabhyanga) gently before bath.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Arjuna, Manjistha, Licorice (Yashtimadhu)"
+  },
+  {
+    "Herb": "Sandalwood",
+    "Remedies": "Apply a paste of turmeric and water (or honey) for mild wounds/skin infections.",
+    "Medicine": "Sandalwood"
+  },
+  {
+    "Herb": "Sandalwood, Licorice (Yashtimadhu), Ginger",
+    "Remedies": "Gram flour (besan) and turmeric paste as a gentle cleanser for pimples.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Sandalwood, Licorice (Yashtimadhu), Ginger"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Remedies": "Turmeric milk (haldi doodh) at night; apply warm compress if needed.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Amalaki (Amla)"
+  },
+  {
+    "Herb": "Turmeric, Clove, Bhringraj",
+    "Remedies": "Cooked apples/banana and buttermilk (chaas) for soothing the stomach.; Use triphala in home preparations (e.g., triphala tea or paste) as supportive remedy.",
+    "Medicine": "Turmeric, Clove, Bhringraj"
+  },
+  {
+    "Herb": "Guduchi, Cinnamon, Pippali",
+    "Remedies": "Steam inhalation with eucalyptus/tulsi/ginger; take slow deep breaths.",
+    "Medicine": "Guduchi, Cinnamon, Pippali"
+  },
+  {
+    "Herb": "Guduchi",
+    "Remedies": "Drink jeera (cumin) water and maintain hydration; avoid excessive spice/alcohol.; Use ginger in home preparations (e.g., ginger tea or paste) as supportive remedy.",
+    "Medicine": "Guduchi"
+  },
+  {
+    "Herb": "Coriander",
+    "Remedies": "Warm poultice with turmeric and hot water compress for sprains; rest and elevation.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Coriander"
+  },
+  {
+    "Herb": "Shatavari",
+    "Remedies": "Triphala powder (1 tsp) with warm water at night for digestion (if not pregnant).; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Shatavari"
+  },
+  {
+    "Herb": "Bhringraj, Guduchi",
+    "Remedies": "Practice gentle breathing (Anulom Vilom/alternate nostril) for 5–10 minutes daily.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.",
+    "Medicine": "Bhringraj, Guduchi"
+  },
+  {
+    "Herb": "Triphala",
+    "Remedies": "Gokshura decoction as urinary/reproductive supportive (use per guidance).; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Triphala"
+  },
+  {
+    "Herb": "Haridra, Gokshura, Bibhitaki",
+    "Remedies": "Avoid heavy/fried foods; prefer light dals, steamed vegetables, and spices like cumin/ginger.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Haridra, Gokshura, Bibhitaki"
+  },
+  {
+    "Herb": "Bibhitaki, Manjistha",
+    "Remedies": "Gram flour (besan) and turmeric paste as a gentle cleanser for pimples.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Bibhitaki, Manjistha"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Remedies": "Aloe vera gel applied to affected area 1–2 times daily.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Amalaki (Amla)"
+  },
+  {
+    "Herb": "Clove",
+    "Remedies": "Warm sesame oil head massage (Shiroabhyanga) gently before bath.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Clove"
+  },
+  {
+    "Herb": "Sandalwood, Manjistha",
+    "Remedies": "Practice restful sleep hygiene and calming meditation 10 minutes daily.; Use sandalwood in home preparations (e.g., sandalwood tea or paste) as supportive remedy.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Sandalwood, Manjistha"
+  },
+  {
+    "Herb": "Manjistha, Triphala",
+    "Remedies": "Moong dal khichdi with ghee and cumin; rest digestive system for 24 hours.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Manjistha, Triphala"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Remedies": "Jeera-coriander-boiled water (sip warm) after meals for digestion.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Bakuchi"
+  },
+  {
+    "Herb": "Haridra",
+    "Remedies": "Ginger tea with jaggery or honey; sip warm throughout the day.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Haridra"
+  },
+  {
+    "Herb": "Ginger, Mustā",
+    "Remedies": "Steam with a few drops of eucalyptus oil; rest and avoid cold exposure.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Ginger, Mustā"
+  },
+  {
+    "Herb": "Guduchi, Aloe vera",
+    "Remedies": "Shatavari (as a cooling tonic) in warm milk for female reproductive support (use per guidance).; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Guduchi, Aloe vera"
+  },
+  {
+    "Herb": "Clove",
+    "Remedies": "Hot milk with turmeric (for non-children) at bedtime; sip warm fluids.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Clove"
+  },
+  {
+    "Herb": "Bibhitaki, Kutki",
+    "Remedies": "Warm ginger-tulsi-honey decoction thrice daily for cough.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Bibhitaki, Kutki"
+  },
+  {
+    "Herb": "Coriander, Ginger, Cardamom",
+    "Remedies": "Warm sitz baths with a little rock salt for postpartum care and mild infections.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Coriander, Ginger, Cardamom"
+  },
+  {
+    "Herb": "Guduchi, Ginger",
+    "Remedies": "Hot milk with turmeric (for non-children) at bedtime; sip warm fluids.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Guduchi, Ginger"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Remedies": "Light walking and gentle leg exercises; keep legs elevated to reduce swelling.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Bakuchi"
+  },
+  {
+    "Herb": "Arjuna, Guduchi, Brahmi",
+    "Remedies": "Avoid heavy/fried foods; prefer light dals, steamed vegetables, and spices like cumin/ginger.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Arjuna, Guduchi, Brahmi"
+  },
+  {
+    "Herb": "Manjistha",
+    "Remedies": "A pinch of hing (asafoetida) in warm water for gas and colic.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Manjistha"
+  },
+  {
+    "Herb": "Bhringraj, Ashwagandha",
+    "Remedies": "Practice gentle breathing (Anulom Vilom/alternate nostril) for 5–10 minutes daily.; Use fennel in home preparations (e.g., fennel tea or paste) as supportive remedy.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Bhringraj, Ashwagandha"
+  },
+  {
+    "Herb": "Coriander, Bakuchi, Bibhitaki",
+    "Remedies": "Hot milk with turmeric (for non-children) at bedtime; sip warm fluids.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Coriander, Bakuchi, Bibhitaki"
+  },
+  {
+    "Herb": "Haritaki, Guduchi",
+    "Remedies": "Gargle with warm salt water; nasal saline rinse for congestion.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.",
+    "Medicine": "Haritaki, Guduchi"
+  },
+  {
+    "Herb": "Turmeric, Sandalwood, Ginger",
+    "Remedies": "Boil coriander and fennel water and sip cool; maintain hygiene and rest.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Turmeric, Sandalwood, Ginger"
+  },
+  {
+    "Herb": "Cardamom, Clove, Cinnamon",
+    "Remedies": "Jeera-coriander-boiled water (sip warm) after meals for digestion.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Cardamom, Clove, Cinnamon"
+  },
+  {
+    "Herb": "Khadira, Ginger, Gokshura",
+    "Remedies": "Gokshura decoction as urinary/reproductive supportive (use per guidance).; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Khadira, Ginger, Gokshura"
+  },
+  {
+    "Herb": "Shatavari",
+    "Remedies": "Steam with a few drops of eucalyptus oil; rest and avoid cold exposure.; Use neem in home preparations (e.g., neem tea or paste) as supportive remedy.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Shatavari"
+  },
+  {
+    "Herb": "Khadira",
+    "Remedies": "Warm poultice with turmeric and hot water compress for sprains; rest and elevation.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Khadira"
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "Remedies": "Aloe vera gel applied to affected area 1–2 times daily.",
+    "Medicine": "Haritaki, Licorice (Yashtimadhu)"
+  },
+  {
+    "Herb": "Cinnamon, Gokshura",
+    "Remedies": "Drink jeera (cumin) water and maintain hydration; avoid excessive spice/alcohol.; Use neem in home preparations (e.g., neem tea or paste) as supportive remedy.",
+    "Medicine": "Cinnamon, Gokshura"
+  },
+  {
+    "Herb": "Guduchi, Haritaki, Neem",
+    "Remedies": "Gentle oil massage with sesame or mustard oil followed by warm fomentation.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Guduchi, Haritaki, Neem"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Remedies": "Salt-water gargle (1/2 tsp salt in warm water) for sore throat.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Amalaki (Amla)"
+  },
+  {
+    "Herb": "Bhringraj, Arjuna",
+    "Remedies": "Gentle oil massage with sesame or mustard oil followed by warm fomentation.; Use sandalwood in home preparations (e.g., sandalwood tea or paste) as supportive remedy.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Bhringraj, Arjuna"
+  },
+  {
+    "Herb": "Pippali, Turmeric, Gokshura",
+    "Remedies": "Fresh ginger and lemon water before meals; avoid cold/raw foods.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.",
+    "Medicine": "Pippali, Turmeric, Gokshura"
+  },
+  {
+    "Herb": "Ginger",
+    "Remedies": "Keep joint moving gently; avoid heavy lifting during acute pain.; Use ginger in home preparations (e.g., ginger tea or paste) as supportive remedy.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Ginger"
+  },
+  {
+    "Herb": "Pippali, Cinnamon, Haridra",
+    "Remedies": "Light walking and gentle leg exercises; keep legs elevated to reduce swelling.; Use aloe vera in home preparations (e.g., aloe vera tea or paste) as supportive remedy.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Pippali, Cinnamon, Haridra"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Remedies": "Warm sitz baths with a little rock salt for postpartum care and mild infections.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.",
+    "Medicine": "Bakuchi"
+  },
+  {
+    "Herb": "Haritaki, Cardamom, Licorice (Yashtimadhu)",
+    "Remedies": "Ashwagandha milk (if appropriate) as a tonic for chronic fatigue (use under guidance).; Use ginger in home preparations (e.g., ginger tea or paste) as supportive remedy.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Haritaki, Cardamom, Licorice (Yashtimadhu)"
+  },
+  {
+    "Herb": "Bhringraj",
+    "Remedies": "Triphala powder (1 tsp) with warm water at night for digestion (if not pregnant).; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Bhringraj"
+  },
+  {
+    "Herb": "Neem, Sandalwood",
+    "Remedies": "Warm sitz baths with a little rock salt for postpartum care and mild infections.",
+    "Medicine": "Neem, Sandalwood"
+  },
+  {
+    "Herb": "Manjistha, Pippali, Arjuna",
+    "Remedies": "Aloe vera gel applied to affected area 1–2 times daily.; Use jeera in home preparations (e.g., jeera tea or paste) as supportive remedy.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Manjistha, Pippali, Arjuna"
+  },
+  {
+    "Herb": "Bhringraj",
+    "Remedies": "Include garlic, ginger, and turmeric in diet moderately; drink warm water with lemon.",
+    "Medicine": "Bhringraj"
+  },
+  {
+    "Herb": "Haritaki, Bakuchi",
+    "Remedies": "Keep joint moving gently; avoid heavy lifting during acute pain.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Haritaki, Bakuchi"
+  },
+  {
+    "Herb": "Bibhitaki, Arjuna, Haritaki",
+    "Remedies": "Sandalwood paste with rose water for soothing inflamed skin.",
+    "Medicine": "Bibhitaki, Arjuna, Haritaki"
+  },
+  {
+    "Herb": "Haritaki, Haridra, Neem",
+    "Remedies": "Neem leaf paste or neem oil applied topically for rashes (test patch first).",
+    "Medicine": "Haritaki, Haridra, Neem"
+  },
+  {
+    "Herb": "Bibhitaki, Haritaki, Ginger",
+    "Remedies": "Sandalwood paste with rose water for soothing inflamed skin.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Bibhitaki, Haritaki, Ginger"
+  },
+  {
+    "Herb": "Cinnamon",
+    "Remedies": "Steam inhalation with tulsi and ginger; inhale for 5–10 minutes.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Cinnamon"
+  },
+  {
+    "Herb": "Cardamom",
+    "Remedies": "Drink jeera (cumin) water and maintain hydration; avoid excessive spice/alcohol.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.",
+    "Medicine": "Cardamom"
+  },
+  {
+    "Herb": "Arjuna",
+    "Remedies": "Cranberry-like local fruits (sour) and buttermilk are soothing; consult if blood present.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Arjuna"
+  },
+  {
+    "Herb": "Ashwagandha, Khadira",
+    "Remedies": "Sandalwood paste with rose water for soothing inflamed skin.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Ashwagandha, Khadira"
+  },
+  {
+    "Herb": "Coriander, Sandalwood",
+    "Remedies": "Cranberry-like local fruits (sour) and buttermilk are soothing; consult if blood present.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Coriander, Sandalwood"
+  },
+  {
+    "Herb": "Manjistha",
+    "Remedies": "Gokshura decoction as urinary/reproductive supportive (use per guidance).; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Manjistha"
+  },
+  {
+    "Herb": "Manjistha",
+    "Remedies": "Steam inhalation with eucalyptus/tulsi/ginger; take slow deep breaths.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Manjistha"
+  },
+  {
+    "Herb": "Neem, Coriander",
+    "Remedies": "Cooked apples/banana and buttermilk (chaas) for soothing the stomach.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Neem, Coriander"
+  },
+  {
+    "Herb": "Bhringraj, Neem",
+    "Remedies": "Warm sesame oil head massage (Shiroabhyanga) gently before bath.; Use neem in home preparations (e.g., neem tea or paste) as supportive remedy.",
+    "Medicine": "Bhringraj, Neem"
+  },
+  {
+    "Herb": "Triphala, Cinnamon",
+    "Remedies": "Warm sesame oil head massage (Shiroabhyanga) gently before bath.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Triphala, Cinnamon"
+  },
+  {
+    "Herb": "Turmeric, Coriander",
+    "Remedies": "Warm sesame oil head massage (Shiroabhyanga) gently before bath.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Turmeric, Coriander"
+  },
+  {
+    "Herb": "Haritaki",
+    "Remedies": "Boil coriander and fennel water and sip cool; maintain hygiene and rest.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Haritaki"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Remedies": "Cinnamon and fenugreek in diet to help blood sugar management (use along with medical advice).; Use jeera in home preparations (e.g., jeera tea or paste) as supportive remedy.",
+    "Medicine": "Amalaki (Amla)"
+  },
+  {
+    "Herb": "Gokshura, Cardamom, Triphala",
+    "Remedies": "Tulsi (holy basil) leaves chewed or brewed as tea for cough and mild fever.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Gokshura, Cardamom, Triphala"
+  },
+  {
+    "Herb": "Manjistha, Turmeric, Licorice (Yashtimadhu)",
+    "Remedies": "Fresh ginger and lemon water before meals; avoid cold/raw foods.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Manjistha, Turmeric, Licorice (Yashtimadhu)"
+  },
+  {
+    "Herb": "Shatavari",
+    "Remedies": "Moong dal khichdi with ghee and cumin; rest digestive system for 24 hours.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Shatavari"
+  },
+  {
+    "Herb": "Shatavari",
+    "Remedies": "Apply a paste of turmeric and water (or honey) for mild wounds/skin infections.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Shatavari"
+  },
+  {
+    "Herb": "Neem, Aloe vera",
+    "Remedies": "Warm poultice with turmeric and hot water compress for sprains; rest and elevation.; Use turmeric in home preparations (e.g., turmeric tea or paste) as supportive remedy.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Neem, Aloe vera"
+  },
+  {
+    "Herb": "Coriander, Khadira, Cinnamon",
+    "Remedies": "Sandalwood paste with rose water for soothing inflamed skin.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Coriander, Khadira, Cinnamon"
+  },
+  {
+    "Herb": "Guduchi, Bibhitaki, Shatavari",
+    "Remedies": "Shatavari (as a cooling tonic) in warm milk for female reproductive support (use per guidance).; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Guduchi, Bibhitaki, Shatavari"
+  },
+  {
+    "Herb": "Coriander, Shatavari",
+    "Remedies": "Hot milk with turmeric (for non-children) at bedtime; sip warm fluids.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Coriander, Shatavari"
+  },
+  {
+    "Herb": "Triphala, Ashwagandha, Guduchi",
+    "Remedies": "Warm sitz baths with a little rock salt for postpartum care and mild infections.; Use ajwain in home preparations (e.g., ajwain tea or paste) as supportive remedy.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Triphala, Ashwagandha, Guduchi"
+  },
+  {
+    "Herb": "Bakuchi, Amalaki (Amla), Turmeric",
+    "Remedies": "Gargle with warm salt water; nasal saline rinse for congestion.",
+    "Medicine": "Bakuchi, Amalaki (Amla), Turmeric"
+  },
+  {
+    "Herb": "Arjuna, Khadira, Cinnamon",
+    "Remedies": "Gokshura decoction as urinary/reproductive supportive (use per guidance).; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Arjuna, Khadira, Cinnamon"
+  },
+  {
+    "Herb": "Neem, Mustā, Guduchi",
+    "Remedies": "Ashwagandha milk (if appropriate) as a tonic for chronic fatigue (use under guidance).; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.",
+    "Medicine": "Neem, Mustā, Guduchi"
+  },
+  {
+    "Herb": "Arjuna, Coriander, Guduchi",
+    "Remedies": "Triphala powder (1 tsp) with warm water at night for digestion (if not pregnant).",
+    "Medicine": "Arjuna, Coriander, Guduchi"
+  },
+  {
+    "Herb": "Turmeric, Pippali, Arjuna",
+    "Remedies": "Gokshura decoction as urinary/reproductive supportive (use per guidance).; Use ashwagandha in home preparations (e.g., ashwagandha tea or paste) as supportive remedy.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Turmeric, Pippali, Arjuna"
+  },
+  {
+    "Herb": "Cardamom, Bhringraj",
+    "Remedies": "A pinch of hing (asafoetida) in warm water for gas and colic.",
+    "Medicine": "Cardamom, Bhringraj"
+  },
+  {
+    "Herb": "Arjuna, Mustā",
+    "Remedies": "A pinch of hing (asafoetida) in warm water for gas and colic.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Arjuna, Mustā"
+  },
+  {
+    "Herb": "Cardamom, Haridra, Manjistha",
+    "Remedies": "Neem leaf paste or neem oil applied topically for rashes (test patch first).; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Cardamom, Haridra, Manjistha"
+  },
+  {
+    "Herb": "Coriander, Shatavari, Mustā",
+    "Remedies": "Apply fresh aloe vera gel topically; keep area clean and dry.; For Panchakarma procedures consult a qualified Ayurvedic practitioner; at home, gentle oil massage (abhyanga) and steam inhalation are safe supportive measures.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Coriander, Shatavari, Mustā"
+  },
+  {
+    "Herb": "Guduchi, Mustā, Triphala",
+    "Remedies": "Warm ginger-tulsi-honey decoction thrice daily for cough.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Guduchi, Mustā, Triphala"
+  },
+  {
+    "Herb": "Clove, Gokshura, Arjuna",
+    "Remedies": "Triphala powder (1 tsp) with warm water at night for digestion (if not pregnant).",
+    "Medicine": "Clove, Gokshura, Arjuna"
+  },
+  {
+    "Herb": "Brahmi, Khadira",
+    "Remedies": "Cranberry-like local fruits (sour) and buttermilk are soothing; consult if blood present.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Brahmi, Khadira"
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu)",
+    "Remedies": "Keep joint moving gently; avoid heavy lifting during acute pain.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Licorice (Yashtimadhu)"
+  },
+  {
+    "Herb": "Gokshura, Ashwagandha",
+    "Remedies": "Gokshura decoction as urinary/reproductive supportive (use per guidance).; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.; Use warm sesame/coconut oil for topical application; essential oils (eucalyptus/tulsi) for inhalation only in small amounts.",
+    "Medicine": "Gokshura, Ashwagandha"
+  },
+  {
+    "Herb": "Khadira",
+    "Remedies": "Apply fresh aloe vera gel topically; keep area clean and dry.; Use licorice in home preparations (e.g., licorice tea or paste) as supportive remedy.",
+    "Medicine": "Khadira"
+  },
+  {
+    "Herb": "Kutki, Ashwagandha, Ginger",
+    "Remedies": "Cooked apples/banana and buttermilk (chaas) for soothing the stomach.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.; Practice 5–10 minutes of calm mindfulness or meditation daily to support healing.",
+    "Medicine": "Kutki, Ashwagandha, Ginger"
+  },
+  {
+    "Herb": "Bakuchi, Mustā, Kutki",
+    "Remedies": "Steam with a few drops of eucalyptus oil; rest and avoid cold exposure.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.",
+    "Medicine": "Bakuchi, Mustā, Kutki"
+  },
+  {
+    "Herb": "Sandalwood, Haritaki, Manjistha",
+    "Remedies": "Cranberry-like local fruits (sour) and buttermilk are soothing; consult if blood present.; Prefer warm, home-cooked meals (khichdi, dal, steamed vegetables) and avoid street/processed foods.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Sandalwood, Haritaki, Manjistha"
+  },
+  {
+    "Herb": "Pippali, Mustā",
+    "Remedies": "A pinch of hing (asafoetida) in warm water for gas and colic.; Daily gentle yoga and pranayama (e.g., deep belly breathing, anulom vilom) for 10–15 minutes.",
+    "Medicine": "Pippali, Mustā"
+  }
+]

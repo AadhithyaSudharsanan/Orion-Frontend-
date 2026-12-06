@@ -1,0 +1,904 @@
+{
+  "recommendations": [
+    {
+      "id": "life_001",
+      "category": "neurological",
+      "recommendation": "Warm whole cow's milk with ghee, soaked peeled almonds; nightly warm sesame oil foot massage (Pada Abhyanga) and fixed bedtime before 10 PM.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 5/90"
+      }
+    },
+    {
+      "id": "life_002",
+      "category": "digestive",
+      "recommendation": "Spiced buttermilk (Takra) churned with roasted cumin and dry ginger; a 100-pace post-meal stroll (Shatapadi) and avoidance of daytime sleeping.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 15/117"
+      }
+    },
+    {
+      "id": "life_003",
+      "category": "respiratory",
+      "recommendation": "Warm barley gruel seasoned with black pepper and dry ginger; daily morning steam inhalation with basil; protect chest from cold exposure.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 18/180"
+      }
+    },
+    {
+      "id": "life_004",
+      "category": "musculoskeletal",
+      "recommendation": "Warm vegetable broths seasoned with garlic and turmeric; gentle localized herbal fomentation (Swedana) and avoidance of direct cold drafts.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 28/95"
+      }
+    },
+    {
+      "id": "life_005",
+      "category": "dermatological",
+      "recommendation": "Bitter greens, green mung bean soup, and sweet pomegranate; avoid midday direct sun exposure and wear loose organic cotton clothing.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 7/82"
+      }
+    },
+    {
+      "id": "life_006",
+      "category": "immunological",
+      "recommendation": "Warm meals enriched with organic Amla, soaked raisins, and pure unheated honey; balanced physical exercise up to half of one's capacity.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 7/31"
+      }
+    },
+    {
+      "id": "life_007",
+      "category": "metabolic",
+      "recommendation": "Old barley (Yava), roasted chickpeas, bitter gourd, and warm water hydration; daily brisk walking of at least 30 minutes in natural sunlight.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 6/50"
+      }
+    },
+    {
+      "id": "life_008",
+      "category": "cardiovascular",
+      "recommendation": "Low-sodium steamed vegetables, boiled rice gruel, and pomegranate; practice daily alternate-nostril breathing (Nadi Shodhana Pranayama).",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 26/42"
+      }
+    },
+    {
+      "id": "life_009",
+      "category": "endocrine",
+      "recommendation": "Wholesome whole grains, cooked cruciferous vegetables with warming spices; practice regular morning Surya Namaskar and avoid stagnant indoor air.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 11/12"
+      }
+    },
+    {
+      "id": "life_010",
+      "category": "reproductive",
+      "recommendation": "Dates, soaked walnuts, warm saffron milk; practice gentle restorative yoga postures and maintain calm, stress-reduced evening routines.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 2/1/15"
+      }
+    },
+    {
+      "id": "life_011",
+      "category": "urinary",
+      "recommendation": "Hydration with barley water, coriander seed infusion, and coconut water; avoid holding natural urges and limit excessive salty/pungent foods.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 26/36"
+      }
+    },
+    {
+      "id": "life_012",
+      "category": "hepatic",
+      "recommendation": "Steamed radishes, fresh turmeric broth, and soaked black raisins; avoid deep-fried oils, alcohol, and late-night heavy suppers.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 16/43"
+      }
+    },
+    {
+      "id": "life_013",
+      "category": "neurological",
+      "recommendation": "Warm medicated oil head massage (Shiro Abhyanga); silent evening contemplation and minimal digital screen exposure before sleep.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 5/81"
+      }
+    },
+    {
+      "id": "life_014",
+      "category": "respiratory",
+      "recommendation": "Warm honey-infused ginger tea taken lukewarm; protect neck and throat with natural wool, avoid ice-cold drinks and refrigerated dairy.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Uttaratantra 52/18"
+      }
+    },
+    {
+      "id": "life_015",
+      "category": "digestive",
+      "recommendation": "Boiled warm water sipped throughout the day, light khichdi with ghee; strict regular meal intervals avoiding overeating or grazing.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Vimanasthana 1/24"
+      }
+    },
+    {
+      "id": "life_016",
+      "category": "musculoskeletal",
+      "recommendation": "Warm sesame oil full-body application, lukewarm water baths; avoid damp floor sitting and vigorous exertion beyond individual threshold.",
+      "source": {
+        "text": "Ashtanga Hridaya",
+        "reference": "Sutrasthana 2/7"
+      }
+    },
+    {
+      "id": "life_017",
+      "category": "dermatological",
+      "recommendation": "Cooling herbal water splash, soaked vetiver infusion wash; avoid spicy fermented foods and limit synthetic garments in warm weather.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 9/10"
+      }
+    },
+    {
+      "id": "life_018",
+      "category": "immunological",
+      "recommendation": "Fresh seasonal fruits, golden milk with pinch of long pepper; synchronized circadian rhythm rising before sunrise (Brahma Muhurta).",
+      "source": {
+        "text": "Ashtanga Hridaya",
+        "reference": "Sutrasthana 2/1"
+      }
+    },
+    {
+      "id": "life_019",
+      "category": "metabolic",
+      "recommendation": "Horse gram (Kulatta) soups, roasted barley flatbreads; brisk daily physical labor or dynamic calisthenics to induce mild sweating.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 21/21"
+      }
+    },
+    {
+      "id": "life_020",
+      "category": "cardiovascular",
+      "recommendation": "Stewed apples with cinnamon, blanched almonds; slow rhythmic diaphragmatic breathing, morning meditation in natural greenery.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 30/13"
+      }
+    },
+    {
+      "id": "life_021",
+      "category": "urinary",
+      "recommendation": "Boiled Gokshura-infused water, tender cucumber slices; wear breathable cotton garments and maintain optimal perineal hygiene.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 7/14"
+      }
+    },
+    {
+      "id": "life_022",
+      "category": "reproductive",
+      "recommendation": "Warm rice cooked in milk with cardamoms; avoid emotional exhaustion, prolonged sitting, and excessively pungent seasonings.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 2/2/20"
+      }
+    },
+    {
+      "id": "life_023",
+      "category": "hepatic",
+      "recommendation": "Bitter gourd juice, fresh leafy green soups; gentle liver area warm compress, strictly avoid stagnant sour foods and vinegar.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Chikitsaprakarana 19/12"
+      }
+    },
+    {
+      "id": "life_024",
+      "category": "neurological",
+      "recommendation": "Brahmi ghee with warm milk, quiet evening walks; prioritize mindfulness, mental decompression, and tranquil sleeping quarters.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 1/3/30"
+      }
+    },
+    {
+      "id": "life_025",
+      "category": "respiratory",
+      "recommendation": "Eucalyptus and camphor dry inhalation, warmed mustard oil chest rub; avoid air-conditioned rooms and chilled culinary items.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Uttaratantra 51/22"
+      }
+    },
+    {
+      "id": "life_026",
+      "category": "digestive",
+      "recommendation": "Chewing small slivers of fresh ginger with rock salt before meals; practice seated Vajrasana posture for 10 minutes post-dining.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Purvakhanda 6/4"
+      }
+    },
+    {
+      "id": "life_027",
+      "category": "musculoskeletal",
+      "recommendation": "Warm castor oil pack applied over stiff joints, warm baths; maintain spine alignment during desk work and stretch every 45 minutes.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 28/82"
+      }
+    },
+    {
+      "id": "life_028",
+      "category": "dermatological",
+      "recommendation": "Neem leaf boiled water bath, topical application of sandalwood paste; avoid sour curd, excess salt, and unventilated damp areas.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 7/98"
+      }
+    },
+    {
+      "id": "life_029",
+      "category": "metabolic",
+      "recommendation": "Fenugreek-infused warm water on an empty stomach, green leaf vegetables; incorporate regular aerobic movement before lunch.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 11/8"
+      }
+    },
+    {
+      "id": "life_030",
+      "category": "immunological",
+      "recommendation": "Daily morning consumption of Chyawanprash with lukewarm water; maintain consistent sleep architecture and solar exposure.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 1/1/62"
+      }
+    },
+    {
+      "id": "life_031",
+      "category": "endocrine",
+      "recommendation": "Sprouted mung beans, warm ginger-cumin decoction; maintain active physical cadence and avoid heavy post-lunch resting.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 21/18"
+      }
+    },
+    {
+      "id": "life_032",
+      "category": "cardiovascular",
+      "recommendation": "Arjuna bark decoction simmered in water and milk; cultivate equanimous emotional habits, avoid sudden bursts of agitation.",
+      "source": {
+        "text": "Chakradatta",
+        "reference": "Hridroga Chikitsa 31/10"
+      }
+    },
+    {
+      "id": "life_033",
+      "category": "urinary",
+      "recommendation": "Boiled watermelon seed tea, tender ridge gourd broth; avoid voluntary suppression of micturition urges and hot sun exposure.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Siddhisthana 9/25"
+      }
+    },
+    {
+      "id": "life_034",
+      "category": "reproductive",
+      "recommendation": "Shatavari milk with organic jaggery; gentle yoga poses such as Baddha Konasana, rest adequately during menstrual cycles.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Sharirasthana 2/25"
+      }
+    },
+    {
+      "id": "life_035",
+      "category": "hepatic",
+      "recommendation": "Bhringraj leaf infusion, freshly squeezed amla juice; maintain disciplined dinner timing completed three hours prior to sleep.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Chikitsaprakarana 19/18"
+      }
+    },
+    {
+      "id": "life_036",
+      "category": "neurological",
+      "recommendation": "Jatamansi decoction rinse, scalp application of cooling coconut-brahmi oil; eliminate loud acoustical and bright flashing environments.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 8/18"
+      }
+    },
+    {
+      "id": "life_037",
+      "category": "respiratory",
+      "recommendation": "Vasaka leaf tea sweetened with small amounts of honey; daily practice of gentle Kapalabhati and Bhastrika pranayama.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 18/65"
+      }
+    },
+    {
+      "id": "life_038",
+      "category": "digestive",
+      "recommendation": "Ajwain seeds chewed with rock salt after meals; practice forward-folding postures (Pashchimottanasana) to enhance digestive fire.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Sutrasthana 46/220"
+      }
+    },
+    {
+      "id": "life_039",
+      "category": "musculoskeletal",
+      "recommendation": "Shallaki resin water extract, warm dry sand compress on knee joints; avoid strenuous running on concrete or uneven hard ground.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Vatavyadhi Chikitsa 24/40"
+      }
+    },
+    {
+      "id": "life_040",
+      "category": "dermatological",
+      "recommendation": "Manjistha tea, consumption of sweet and bitter cooling fruits; cleanse skin strictly using unperfumed natural gram flour paste.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 4/11"
+      }
+    },
+    {
+      "id": "life_041",
+      "category": "metabolic",
+      "recommendation": "Vijayasar wood infused overnight drinking water, boiled leafy greens; sustained brisk cycling or stair climbing daily.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 11/9"
+      }
+    },
+    {
+      "id": "life_042",
+      "category": "immunological",
+      "recommendation": "Warm infusion of Tulsi and black pepper; maintain proper nasal cleansing (Jala Neti) and avoid sleeping during dawn hours.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 5/102"
+      }
+    },
+    {
+      "id": "life_043",
+      "category": "endocrine",
+      "recommendation": "Guggulu formulations with warm water, avoid refined white sugars; maintain high physical activity and wake before dawn.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 28/195"
+      }
+    },
+    {
+      "id": "life_044",
+      "category": "cardiovascular",
+      "recommendation": "Garlic cloves sautéed in ghee, stewed seasonal vegetables; avoid emotional suppression and sedentary prolonged postures.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 26/80"
+      }
+    },
+    {
+      "id": "life_045",
+      "category": "urinary",
+      "recommendation": "Punarvana root water decoction, tender ash gourd soup; avoid high sodium preserves, pickles, and dry smoked meats.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 16/70"
+      }
+    },
+    {
+      "id": "life_046",
+      "category": "reproductive",
+      "recommendation": "Ashwagandha root simmered with milk, soaked figs; observe adequate mental rest and avoid taxing travel over rough terrain.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 2/1/32"
+      }
+    },
+    {
+      "id": "life_047",
+      "category": "hepatic",
+      "recommendation": "Katuki powder taken with lukewarm water, pure bitter gourd puree; abstain from canned preserved foods and night shifts.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 9/18"
+      }
+    },
+    {
+      "id": "life_048",
+      "category": "neurological",
+      "recommendation": "Shankhpushpi syrup or infusion, light easily digestible dinner; practice calming Bhramari pranayama before turning off lights.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 1/3/31"
+      }
+    },
+    {
+      "id": "life_049",
+      "category": "respiratory",
+      "recommendation": "Kantakari decoction, hot soups with cloves; avoid dusty environments and keep bedroom free of dust mites and mold.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 18/112"
+      }
+    },
+    {
+      "id": "life_050",
+      "category": "digestive",
+      "recommendation": "Pippali seasoned warm mung soup; avoid drinking water immediately before or right after a meal; chew food deliberately.",
+      "source": {
+        "text": "Ashtanga Hridaya",
+        "reference": "Sutrasthana 5/14"
+      }
+    },
+    {
+      "id": "life_051",
+      "category": "musculoskeletal",
+      "recommendation": "Rasna decoction, warm sesame pouch massage (Pinda Sweda); avoid walking barefoot on cold tiles or frozen ground.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 25/40"
+      }
+    },
+    {
+      "id": "life_052",
+      "category": "dermatological",
+      "recommendation": "Khadira wood decoction, fresh green gourd juices; cleanse face with cold rosewater, avoid abrasive chemical scrubs.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 7/60"
+      }
+    },
+    {
+      "id": "life_053",
+      "category": "metabolic",
+      "recommendation": "Methi seed sprouts, high-fiber barley porridge; practice brisk evening walks and avoid resting right after dining.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Dhanyavarga 3/42"
+      }
+    },
+    {
+      "id": "life_054",
+      "category": "immunological",
+      "recommendation": "Guduchi stem tea with raw organic honey; practice nasal oil installation (Nasya) with Anu Taila every morning.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 5/56"
+      }
+    },
+    {
+      "id": "life_055",
+      "category": "endocrine",
+      "recommendation": "Kanchnar decoction, warm lightly cooked vegetables; practice throat-stimulating Ujjayi breathing and Sarvangasana.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 18/25"
+      }
+    },
+    {
+      "id": "life_056",
+      "category": "cardiovascular",
+      "recommendation": "Sarpagandha extract, steamed pumpkin and zucchini; avoid anger, loud heated discussions, and stimulating late beverages.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 11/44"
+      }
+    },
+    {
+      "id": "life_057",
+      "category": "urinary",
+      "recommendation": "Varuna bark boiled water, abundant fluid intake; avoid suppressing bodily urges (Vegas) and refrain from holding urine.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 7/18"
+      }
+    },
+    {
+      "id": "life_058",
+      "category": "reproductive",
+      "recommendation": "Kapikacchu seeds in boiled cow's milk; maintain emotional grounding, limit physical and mental exhaustion.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 2/3/14"
+      }
+    },
+    {
+      "id": "life_059",
+      "category": "hepatic",
+      "recommendation": "Kalmegh bitter decoction, clear vegetable broths; avoid deep frying, hydrogenated oils, and bakery confections.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Chikitsaprakarana 19/22"
+      }
+    },
+    {
+      "id": "life_060",
+      "category": "neurological",
+      "recommendation": "Mandukaparni juice with cow's milk; daily cognitive reading in morning hours, avoid excessive television stimulation.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 1/3/30"
+      }
+    },
+    {
+      "id": "life_061",
+      "category": "respiratory",
+      "recommendation": "Haridra (turmeric) milk with black pepper; avoid sudden temperature changes from air conditioning to heat outside.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Uttaratantra 52/24"
+      }
+    },
+    {
+      "id": "life_062",
+      "category": "digestive",
+      "recommendation": "Chitrakadi Vati with warm water, small frequent meals; avoid cold ice cream, chilled beverages, and heavy curd.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 15/96"
+      }
+    },
+    {
+      "id": "life_063",
+      "category": "musculoskeletal",
+      "recommendation": "Nirgundi leaf vapor fomentation, warm mustard oil massage; engage in low-impact swimming or gentle water mobility exercises.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 4/12"
+      }
+    },
+    {
+      "id": "life_064",
+      "category": "dermatological",
+      "recommendation": "Sariva (Indian Sarsaparilla) cooling infusion, ripe melons; avoid excessive fermented condiments, vinegar, and synthetic soaps.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 25/38"
+      }
+    },
+    {
+      "id": "life_065",
+      "category": "metabolic",
+      "recommendation": "Gymnema (Meshashringi) leaf tea, sprouted fenugreek salads; brisk 45-minute daily walks, avoid refined sugar entirely.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 11/10"
+      }
+    },
+    {
+      "id": "life_066",
+      "category": "immunological",
+      "recommendation": "Haritaki fruit powder with rock salt or jaggery; daily rhythmic morning elimination habits, stay hydrated with lukewarm water.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 1/1/29"
+      }
+    },
+    {
+      "id": "life_067",
+      "category": "endocrine",
+      "recommendation": "Triphala powder taken nightly with warm water; practice dynamic stretching, avoid daytime sleeping to balance Kapha.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 1/3/41"
+      }
+    },
+    {
+      "id": "life_068",
+      "category": "cardiovascular",
+      "recommendation": "Pushkarmool root decoction, light boiled foods; avoid lifting overly heavy weights and practice cardiac-safe gentle walks.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 26/78"
+      }
+    },
+    {
+      "id": "life_069",
+      "category": "urinary",
+      "recommendation": "Pashanbheda decoction, liberal fluid consumption; avoid spinach, excessive tomatoes, and unboiled hard tap water.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 7/12"
+      }
+    },
+    {
+      "id": "life_070",
+      "category": "reproductive",
+      "recommendation": "Lodhra bark tea, light lentils and cooling basmati rice; practice restorative rest, avoid heavy physical strain during cycles.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 30/118"
+      }
+    },
+    {
+      "id": "life_071",
+      "category": "hepatic",
+      "recommendation": "Sharpunkha decoction, stewed apples and pomegranates; avoid carbonated sodas, processed meat, and synthetic chemical additives.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Chikitsaprakarana 19/28"
+      }
+    },
+    {
+      "id": "life_072",
+      "category": "neurological",
+      "recommendation": "Tagara root infusion, warm milk with nutmeg; sleep in completely darkened rooms and avoid late-night caffeine or tea.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 21/48"
+      }
+    },
+    {
+      "id": "life_073",
+      "category": "respiratory",
+      "recommendation": "Talisapatra powder with rock sugar; avoid sudden drafts of cold air and practice slow thoracic lung expansion exercises.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 8/145"
+      }
+    },
+    {
+      "id": "life_074",
+      "category": "digestive",
+      "recommendation": "Hingvastak powder mixed in the first morsel of warm rice with ghee; avoid raw cold salads, cabbage, and uncooked beans.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Chikitsaprakarana 22/15"
+      }
+    },
+    {
+      "id": "life_075",
+      "category": "musculoskeletal",
+      "recommendation": "Bala (Sida cordifolia) root decoction, gentle oil abhyanga; avoid sudden jerking joint motions and maintain joint warmth.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 28/77"
+      }
+    },
+    {
+      "id": "life_076",
+      "category": "dermatological",
+      "recommendation": "Bakuchi seed paste locally with sun exposure monitoring; avoid incompatible food combinations like milk with sour fruits.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 9/22"
+      }
+    },
+    {
+      "id": "life_077",
+      "category": "metabolic",
+      "recommendation": "Karela (Bitter Melon) soup, soaked fenugreek seeds; engage in non-sedentary occupations and incorporate walking desks.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 27/110"
+      }
+    },
+    {
+      "id": "life_078",
+      "category": "immunological",
+      "recommendation": "Bibhitaki fruit roasted in ghee, chewed slowly; rinse mouth with warm saline daily, observe proper oral hygiene (Dantadhavana).",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 5/72"
+      }
+    },
+    {
+      "id": "life_079",
+      "category": "endocrine",
+      "recommendation": "Varunadi Kashayam, roasted barley grain diet; avoid daytime naps, practice brisk walking uphill to stimulate lymph flow.",
+      "source": {
+        "text": "Ashtanga Hridaya",
+        "reference": "Sutrasthana 15/21"
+      }
+    },
+    {
+      "id": "life_080",
+      "category": "cardiovascular",
+      "recommendation": "Lohasava tonic with equal warm water after food; eat iron-rich pomegranate and beets, avoid mental panic and chronic worry.",
+      "source": {
+        "text": "Sharngadhara Samhita",
+        "reference": "Madhyamakhanda 10/34"
+      }
+    },
+    {
+      "id": "life_081",
+      "category": "urinary",
+      "recommendation": "Chandan (Sandalwood) water infusion, tender coconut water; avoid spicy peppers and direct exposure to blazing afternoon sun.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Uttaratantra 58/35"
+      }
+    },
+    {
+      "id": "life_082",
+      "category": "reproductive",
+      "recommendation": "Gokshuradi Guggulu, steamed leafy greens; maintain consistent pelvic floor stretching, avoid excessive physical depletion.",
+      "source": {
+        "text": "Sharngadhara Samhita",
+        "reference": "Madhyamakhanda 7/84"
+      }
+    },
+    {
+      "id": "life_083",
+      "category": "hepatic",
+      "recommendation": "Bhumyamalaki decoction, freshly boiled vegetables; strictly eliminate alcoholic beverages and heavily spiced fried foods.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 16/112"
+      }
+    },
+    {
+      "id": "life_084",
+      "category": "neurological",
+      "recommendation": "Jyotishmati seed oil applied to crown of head; practice meditation in serene spaces, avoid extreme sensory overload.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 2/3"
+      }
+    },
+    {
+      "id": "life_085",
+      "category": "respiratory",
+      "recommendation": "Somlata decoction, inhalation of herbal steam; avoid exposure to industrial fumes, chemical sprays, and cigarette smoke.",
+      "source": {
+        "text": "Sushruta Samhita",
+        "reference": "Chikitsasthana 29/14"
+      }
+    },
+    {
+      "id": "life_086",
+      "category": "digestive",
+      "recommendation": "Bilva (Bael) fruit sherbet, cooked warm gruel; avoid raw unripe fruit and maintain strictly sterilized drinking water.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 19/110"
+      }
+    },
+    {
+      "id": "life_087",
+      "category": "musculoskeletal",
+      "recommendation": "Prasarani taila external massage, warm water baths; practice gradual gentle flexion and extension of stiff joints.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Vatavyadhi Chikitsa 24/150"
+      }
+    },
+    {
+      "id": "life_088",
+      "category": "dermatological",
+      "recommendation": "Daruharidra wash, balanced intake of cooling greens; avoid excessively oily junk food and synthetic cosmetics.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 4/12"
+      }
+    },
+    {
+      "id": "life_089",
+      "category": "metabolic",
+      "recommendation": "Shilajit with lukewarm water, roasted barley flour; avoid sedentary couch rest after meals, take regular post-meal walks.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 1/3/48"
+      }
+    },
+    {
+      "id": "life_090",
+      "category": "immunological",
+      "recommendation": "Amritarishta formulation with warm water; ensure fresh air ventilation in residential quarters and avoid toxic indoor molds.",
+      "source": {
+        "text": "Bhaishajya Ratnavali",
+        "reference": "Jwaradhikara 5/675"
+      }
+    },
+    {
+      "id": "life_091",
+      "category": "endocrine",
+      "recommendation": "Lodhra and Asoka decoctions, light boiled khichdi; avoid emotional suppression and observe gentle daily physical movement.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 30/92"
+      }
+    },
+    {
+      "id": "life_092",
+      "category": "cardiovascular",
+      "recommendation": "Gokshura and Arjuna tea, steamed seasonal squashes; practice relaxing progressive muscle relaxation before bedtime.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Hridroga Chikitsa 32/12"
+      }
+    },
+    {
+      "id": "life_093",
+      "category": "urinary",
+      "recommendation": "Usheera (Vetiver) infused cold water sip, sweet fresh fruits; avoid prolonged holding of bladder urges and tight nylon wear.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 4/14"
+      }
+    },
+    {
+      "id": "life_094",
+      "category": "reproductive",
+      "recommendation": "Safed Musli boiled in milk, soaked almonds; maintain stable sleep-wake cycles and avoid chronic physical burnout.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Purvakhanda 6/190"
+      }
+    },
+    {
+      "id": "life_095",
+      "category": "hepatic",
+      "recommendation": "Kasani (Chicory) seed infusion, fresh steamed radishes; avoid smoking, deep frying, and artificial food coloring agents.",
+      "source": {
+        "text": "Bhavaprakasha",
+        "reference": "Chikitsaprakarana 19/35"
+      }
+    },
+    {
+      "id": "life_096",
+      "category": "neurological",
+      "recommendation": "Vacha (Calamus) root paste applied to forehead, warm foot baths; avoid overstimulating media right before sleep.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sharirasthana 8/50"
+      }
+    },
+    {
+      "id": "life_097",
+      "category": "respiratory",
+      "recommendation": "Bharangi root tea, hot barley soups; keep neck covered in winter winds and practice abdominal yogic breathing.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 18/85"
+      }
+    },
+    {
+      "id": "life_098",
+      "category": "digestive",
+      "recommendation": "Dhania-Jeera (coriander-cumin) tea sipped warm; avoid eating when anxious, upset, or distracted by screens.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Vimanasthana 1/25"
+      }
+    },
+    {
+      "id": "life_099",
+      "category": "musculoskeletal",
+      "recommendation": "Mahanarayana oil gentle abhyanga, warm epsom/rock salt baths; avoid lifting heavy loads with rounded spinal posture.",
+      "source": {
+        "text": "Bhaishajya Ratnavali",
+        "reference": "Vatavyadhi Chikitsa 26/142"
+      }
+    },
+    {
+      "id": "life_100",
+      "category": "dermatological",
+      "recommendation": "Chandanadi taila application, fresh green leafy salads with ghee; wear sun protective hats and avoid hot chemical spas.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 7/115"
+      }
+    }
+  ]
+}

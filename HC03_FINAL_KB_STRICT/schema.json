@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HC03 Ayurvedic Herb Matcher Knowledge Base",
+  "type": "object",
+  "description": "Structural validation contract for the existing HC03 knowledge-base records.",
+  "properties": {
+    "herbs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "scientific_name",
+          "categories",
+          "indications",
+          "contraindications",
+          "incompatible_combinations"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "scientific_name": {
+            "type": "string"
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "indications": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "symptom",
+                "features",
+                "source"
+              ],
+              "properties": {
+                "symptom": {
+                  "type": "string"
+                },
+                "features": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "source": {
+                  "type": "object",
+                  "required": [
+                    "text",
+                    "chapter",
+                    "reference"
+                  ],
+                  "properties": {
+                    "text": {
+                      "type": "string"
+                    },
+                    "chapter": {
+                      "type": "string"
+                    },
+                    "reference": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "contraindications": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "incompatible_combinations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

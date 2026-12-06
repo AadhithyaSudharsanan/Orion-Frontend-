@@ -1,0 +1,1494 @@
+[
+  {
+    "Herb": "Shatavari, Triphala, Ashwagandha",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Turmeric, Kutki",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Ginger, Khadira",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu), Ginger",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "nausea",
+          "vomiting",
+          "sour belching",
+          "heartburn",
+          "acidity"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Arjuna, Manjistha, Licorice (Yashtimadhu)",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "seizures",
+          "loss of consciousness",
+          "confusion",
+          "aura before seizure"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Sandalwood",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "papules and pustules",
+          "oily skin",
+          "scarring",
+          "burning sensation"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Sandalwood, Licorice (Yashtimadhu), Ginger",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "white depigmented patches",
+          "gradual spread",
+          "occasional itching"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "categories": [
+      {
+        "id": "constitutional",
+        "name": "General & Constitutional",
+        "symptoms": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Turmeric, Clove, Bhringraj",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Guduchi, Cinnamon, Pippali",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Guduchi",
+    "categories": [
+      {
+        "id": "urinary",
+        "name": "Urinary & Renal",
+        "symptoms": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Coriander",
+    "categories": [
+      {
+        "id": "musculoskeletal",
+        "name": "Musculoskeletal & Joints",
+        "symptoms": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Shatavari",
+    "categories": [
+      {
+        "id": "constitutional",
+        "name": "General & Constitutional",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bhringraj, Guduchi",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "seizures",
+          "loss of consciousness",
+          "confusion",
+          "aura before seizure"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Triphala",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "erectile dysfunction",
+          "premature ejaculation",
+          "pelvic pain"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Haridra, Gokshura, Bibhitaki",
+    "categories": [
+      {
+        "id": "metabolic",
+        "name": "Endocrine & Metabolic",
+        "symptoms": [
+          "weight gain",
+          "fatigue",
+          "excessive hunger",
+          "bloating"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bibhitaki, Manjistha",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Clove",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "tremors",
+          "numbness",
+          "pain radiating down a limb",
+          "memory issues"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Sandalwood, Manjistha",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "tremors",
+          "numbness",
+          "pain radiating down a limb",
+          "memory issues"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Manjistha, Triphala",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bakuchi",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Haridra",
+    "categories": [
+      {
+        "id": "oral",
+        "name": "Oral & Dental",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Ginger, Mustā",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Guduchi, Aloe vera",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Clove",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bibhitaki, Kutki",
+    "categories": [
+      {
+        "id": "ent",
+        "name": "Ear, Nose & Throat (ENT)",
+        "symptoms": [
+          "sore throat",
+          "swollen tonsils",
+          "difficulty swallowing"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Coriander, Ginger, Cardamom",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "erectile dysfunction",
+          "premature ejaculation",
+          "pelvic pain"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Guduchi, Ginger",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bakuchi",
+    "categories": [
+      {
+        "id": "cardiovascular",
+        "name": "Cardiovascular & Fluid Dynamics",
+        "symptoms": [
+          "palpitations",
+          "chest pain",
+          "breathlessness on exertion",
+          "swelling in legs"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Arjuna, Guduchi, Brahmi",
+    "categories": [
+      {
+        "id": "metabolic",
+        "name": "Endocrine & Metabolic",
+        "symptoms": [
+          "edema",
+          "electrolyte imbalance",
+          "sluggishness"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Manjistha",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "constipation",
+          "hard stools",
+          "abdominal distension",
+          "low appetite"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bhringraj, Ashwagandha",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Coriander, Bakuchi, Bibhitaki",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Haritaki, Guduchi",
+    "categories": [
+      {
+        "id": "ent",
+        "name": "Ear, Nose & Throat (ENT)",
+        "symptoms": [
+          "ear pain",
+          "decreased hearing",
+          "discharge from ear",
+          "tinnitus"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Turmeric, Sandalwood, Ginger",
+    "categories": [
+      {
+        "id": "urinary",
+        "name": "Urinary & Renal",
+        "symptoms": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Cardamom, Clove, Cinnamon",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Khadira, Ginger, Gokshura",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "painful intercourse",
+          "recurrent infections",
+          "hormonal imbalance"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Shatavari",
+    "categories": [
+      {
+        "id": "ent",
+        "name": "Ear, Nose & Throat (ENT)",
+        "symptoms": [
+          "nasal congestion",
+          "loss of smell",
+          "epistaxis",
+          "sinusitis"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Khadira",
+    "categories": [
+      {
+        "id": "musculoskeletal",
+        "name": "Musculoskeletal & Joints",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Cinnamon, Gokshura",
+    "categories": [
+      {
+        "id": "urinary",
+        "name": "Urinary & Renal",
+        "symptoms": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Guduchi, Haritaki, Neem",
+    "categories": [
+      {
+        "id": "musculoskeletal",
+        "name": "Musculoskeletal & Joints",
+        "symptoms": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "categories": [
+      {
+        "id": "constitutional",
+        "name": "General & Constitutional",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bhringraj, Arjuna",
+    "categories": [
+      {
+        "id": "musculoskeletal",
+        "name": "Musculoskeletal & Joints",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Pippali, Turmeric, Gokshura",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Ginger",
+    "categories": [
+      {
+        "id": "musculoskeletal",
+        "name": "Musculoskeletal & Joints",
+        "symptoms": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Pippali, Cinnamon, Haridra",
+    "categories": [
+      {
+        "id": "cardiovascular",
+        "name": "Cardiovascular & Fluid Dynamics",
+        "symptoms": [
+          "unexplained bleeding",
+          "weakness",
+          "dizziness",
+          "fainting"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bakuchi",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Haritaki, Cardamom, Licorice (Yashtimadhu)",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "seizures",
+          "loss of consciousness",
+          "confusion",
+          "aura before seizure"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bhringraj",
+    "categories": [
+      {
+        "id": "immunological",
+        "name": "Immunological & Vitality",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Neem, Sandalwood",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Manjistha, Pippali, Arjuna",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "papules and pustules",
+          "oily skin",
+          "scarring",
+          "burning sensation"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bhringraj",
+    "categories": [
+      {
+        "id": "cardiovascular",
+        "name": "Cardiovascular & Fluid Dynamics",
+        "symptoms": [
+          "palpitations",
+          "chest pain",
+          "breathlessness on exertion",
+          "swelling in legs"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Haritaki, Bakuchi",
+    "categories": [
+      {
+        "id": "musculoskeletal",
+        "name": "Musculoskeletal & Joints",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bibhitaki, Arjuna, Haritaki",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "papules and pustules",
+          "oily skin",
+          "scarring",
+          "burning sensation"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Haritaki, Haridra, Neem",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bibhitaki, Haritaki, Ginger",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "white depigmented patches",
+          "gradual spread",
+          "occasional itching"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Cinnamon",
+    "categories": [
+      {
+        "id": "oral",
+        "name": "Oral & Dental",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Cardamom",
+    "categories": [
+      {
+        "id": "urinary",
+        "name": "Urinary & Renal",
+        "symptoms": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Arjuna",
+    "categories": [
+      {
+        "id": "urinary",
+        "name": "Urinary & Renal",
+        "symptoms": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Ashwagandha, Khadira",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "white depigmented patches",
+          "gradual spread",
+          "occasional itching"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Coriander, Sandalwood",
+    "categories": [
+      {
+        "id": "urinary",
+        "name": "Urinary & Renal",
+        "symptoms": [
+          "increased thirst",
+          "excessive urination",
+          "sugar in urine"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Manjistha",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Manjistha",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Neem, Coriander",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "constipation",
+          "hard stools",
+          "abdominal distension",
+          "low appetite"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bhringraj, Neem",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "tremors",
+          "numbness",
+          "pain radiating down a limb",
+          "memory issues"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Triphala, Cinnamon",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Turmeric, Coriander",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "tremors",
+          "numbness",
+          "pain radiating down a limb",
+          "memory issues"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Haritaki",
+    "categories": [
+      {
+        "id": "urinary",
+        "name": "Urinary & Renal",
+        "symptoms": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "categories": [
+      {
+        "id": "metabolic",
+        "name": "Endocrine & Metabolic",
+        "symptoms": [
+          "weight gain",
+          "fatigue",
+          "excessive hunger",
+          "bloating"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Gokshura, Cardamom, Triphala",
+    "categories": [
+      {
+        "id": "oral",
+        "name": "Oral & Dental",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Manjistha, Turmeric, Licorice (Yashtimadhu)",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "nausea",
+          "vomiting",
+          "sour belching",
+          "heartburn",
+          "acidity"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Shatavari",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "nausea",
+          "vomiting",
+          "sour belching",
+          "heartburn",
+          "acidity"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Shatavari",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Neem, Aloe vera",
+    "categories": [
+      {
+        "id": "musculoskeletal",
+        "name": "Musculoskeletal & Joints",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Coriander, Khadira, Cinnamon",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Guduchi, Bibhitaki, Shatavari",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "painful intercourse",
+          "recurrent infections",
+          "hormonal imbalance"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Coriander, Shatavari",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Triphala, Ashwagandha, Guduchi",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "erectile dysfunction",
+          "premature ejaculation",
+          "pelvic pain"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bakuchi, Amalaki (Amla), Turmeric",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Arjuna, Khadira, Cinnamon",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Neem, Mustā, Guduchi",
+    "categories": [
+      {
+        "id": "neurological",
+        "name": "Neurological & Cognitive",
+        "symptoms": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Arjuna, Coriander, Guduchi",
+    "categories": [
+      {
+        "id": "constitutional",
+        "name": "General & Constitutional",
+        "symptoms": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Turmeric, Pippali, Arjuna",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "erectile dysfunction",
+          "premature ejaculation",
+          "pelvic pain"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Cardamom, Bhringraj",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "constipation",
+          "hard stools",
+          "abdominal distension",
+          "low appetite"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Arjuna, Mustā",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "constipation",
+          "hard stools",
+          "abdominal distension",
+          "low appetite"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Cardamom, Haridra, Manjistha",
+    "categories": [
+      {
+        "id": "dermatological",
+        "name": "Dermatological & Skin",
+        "symptoms": [
+          "white depigmented patches",
+          "gradual spread",
+          "occasional itching"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Coriander, Shatavari, Mustā",
+    "categories": [
+      {
+        "id": "oral",
+        "name": "Oral & Dental",
+        "symptoms": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Guduchi, Mustā, Triphala",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Clove, Gokshura, Arjuna",
+    "categories": [
+      {
+        "id": "oral",
+        "name": "Oral & Dental",
+        "symptoms": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Brahmi, Khadira",
+    "categories": [
+      {
+        "id": "urinary",
+        "name": "Urinary & Renal",
+        "symptoms": [
+          "protein in urine",
+          "foamy urine",
+          "edema",
+          "decreased urine output"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu)",
+    "categories": [
+      {
+        "id": "musculoskeletal",
+        "name": "Musculoskeletal & Joints",
+        "symptoms": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Gokshura, Ashwagandha",
+    "categories": [
+      {
+        "id": "reproductive",
+        "name": "Reproductive & Urogenital",
+        "symptoms": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Khadira",
+    "categories": [
+      {
+        "id": "immunological",
+        "name": "Immunological & Vitality",
+        "symptoms": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Kutki, Ashwagandha, Ginger",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "nausea",
+          "vomiting",
+          "sour belching",
+          "heartburn",
+          "acidity"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Bakuchi, Mustā, Kutki",
+    "categories": [
+      {
+        "id": "respiratory",
+        "name": "Respiratory & Pulmonary",
+        "symptoms": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Sandalwood, Haritaki, Manjistha",
+    "categories": [
+      {
+        "id": "urinary",
+        "name": "Urinary & Renal",
+        "symptoms": [
+          "increased thirst",
+          "excessive urination",
+          "sugar in urine"
+        ]
+      }
+    ]
+  },
+  {
+    "Herb": "Pippali, Mustā",
+    "categories": [
+      {
+        "id": "digestive",
+        "name": "Digestive & Gastrointestinal",
+        "symptoms": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,2737 @@
+[
+  {
+    "id": "herb_001",
+    "name": "Shatavari, Triphala, Ashwagandha",
+    "scientific_name": "Asparagus racemosus Willd., Emblica officinalis, Terminalia chebula, Terminalia bellirica, Withania somnifera Dunal",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Jaundice (Kamala) - variant 9",
+        "features": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 1",
+          "reference": "Verse 1"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid suppression of natural urges"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_002",
+    "name": "Haritaki, Licorice (Yashtimadhu)",
+    "scientific_name": "Terminalia chebula Retz., Glycyrrhiza glabra Linn.",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Migraines",
+        "features": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 2",
+          "reference": "Verse 2"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_003",
+    "name": "Turmeric, Kutki",
+    "scientific_name": "Curcuma longa Linn., Picrorhiza kurroa Royle ex Benth.",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Parkinson-like symptoms",
+        "features": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 3",
+          "reference": "Verse 3"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid incompatible food combinations"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_004",
+    "name": "Ginger, Khadira",
+    "scientific_name": "Zingiber officinale Roxb., Acacia catechu (Linn.f.) Willd.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Hiccup (Hikka)",
+        "features": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 4",
+          "reference": "Verse 4"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid alcohol and excess salt"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_005",
+    "name": "Licorice (Yashtimadhu), Ginger",
+    "scientific_name": "Glycyrrhiza glabra Linn., Zingiber officinale Roxb.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Indigestion (Ajeerna)",
+        "features": [
+          "nausea",
+          "vomiting",
+          "sour belching",
+          "heartburn",
+          "acidity"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 5",
+          "reference": "Verse 5"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid incompatible food combinations"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_006",
+    "name": "Arjuna, Manjistha, Licorice (Yashtimadhu)",
+    "scientific_name": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn., Rubia cordifolia Linn., Glycyrrhiza glabra Linn.",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Epilepsy (Apasmaram)",
+        "features": [
+          "seizures",
+          "loss of consciousness",
+          "confusion",
+          "aura before seizure"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 6",
+          "reference": "Verse 6"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_007",
+    "name": "Sandalwood",
+    "scientific_name": "Santalum album Linn.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Allergic Dermatitis",
+        "features": [
+          "papules and pustules",
+          "oily skin",
+          "scarring",
+          "burning sensation"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 7",
+          "reference": "Verse 7"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_008",
+    "name": "Sandalwood, Licorice (Yashtimadhu), Ginger",
+    "scientific_name": "Santalum album Linn., Glycyrrhiza glabra Linn., Zingiber officinale Roxb.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Psoriasis-like conditions",
+        "features": [
+          "white depigmented patches",
+          "gradual spread",
+          "occasional itching"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 8",
+          "reference": "Verse 8"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_009",
+    "name": "Amalaki (Amla)",
+    "scientific_name": "Emblica officinalis Gaertn.",
+    "categories": [
+      "general",
+      "constitutional"
+    ],
+    "indications": [
+      {
+        "symptom": "Ear Disorders (Karna Roga)",
+        "features": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 9",
+          "reference": "Verse 9"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid dairy temporarily"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_010",
+    "name": "Turmeric, Clove, Bhringraj",
+    "scientific_name": "Curcuma longa Linn., Syzygium aromaticum (Linn.) Merr. & L.M.Perry, Eclipta alba (L.) Hassk.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Jaundice (Kamala)",
+        "features": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 10",
+          "reference": "Verse 10"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_011",
+    "name": "Guduchi, Cinnamon, Pippali",
+    "scientific_name": "Tinospora cordifolia (Willd.) Miers., Cinnamomum verum J.Presl, Piper longum Linn.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Sinus Infection",
+        "features": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 11",
+          "reference": "Verse 11"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid dairy temporarily"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_012",
+    "name": "Guduchi",
+    "scientific_name": "Tinospora cordifolia (Willd.) Miers.",
+    "categories": [
+      "urinary"
+    ],
+    "indications": [
+      {
+        "symptom": "Wasting (Kshaya) - variant 18",
+        "features": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 12",
+          "reference": "Verse 12"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid alcohol and excess salt"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_013",
+    "name": "Coriander",
+    "scientific_name": "Coriandrum sativum Linn.",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "Food Allergies & Parasites",
+        "features": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 13",
+          "reference": "Verse 13"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid sun exposure"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_014",
+    "name": "Shatavari",
+    "scientific_name": "Asparagus racemosus Willd.",
+    "categories": [
+      "general",
+      "constitutional"
+    ],
+    "indications": [
+      {
+        "symptom": "Hemorrhoids (Arshas) - variant 11",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 14",
+          "reference": "Verse 14"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid cold/raw foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_015",
+    "name": "Bhringraj, Guduchi",
+    "scientific_name": "Eclipta alba (L.) Hassk., Tinospora cordifolia (Willd.) Miers.",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Migraines",
+        "features": [
+          "seizures",
+          "loss of consciousness",
+          "confusion",
+          "aura before seizure"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 15",
+          "reference": "Verse 15"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid spicy/heavy foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_016",
+    "name": "Triphala",
+    "scientific_name": "Emblica officinalis, Terminalia chebula, Terminalia bellirica",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Venereal Diseases",
+        "features": [
+          "erectile dysfunction",
+          "premature ejaculation",
+          "pelvic pain"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 16",
+          "reference": "Verse 16"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid incompatible food combinations"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_017",
+    "name": "Haridra, Gokshura, Bibhitaki",
+    "scientific_name": "Curcuma longa Linn., Tribulus terrestris Linn., Terminalia bellirica Roxb.",
+    "categories": [
+      "metabolic"
+    ],
+    "indications": [
+      {
+        "symptom": "Thirst Disorders (Trishna)",
+        "features": [
+          "weight gain",
+          "fatigue",
+          "excessive hunger",
+          "bloating"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 17",
+          "reference": "Verse 17"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid suppression of natural urges"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_018",
+    "name": "Bibhitaki, Manjistha",
+    "scientific_name": "Terminalia bellirica Roxb., Rubia cordifolia Linn.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Allergic Dermatitis",
+        "features": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 18",
+          "reference": "Verse 18"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid incompatible food combinations"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_019",
+    "name": "Amalaki (Amla)",
+    "scientific_name": "Emblica officinalis Gaertn.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Skin Beauty Care",
+        "features": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 19",
+          "reference": "Verse 19"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid dairy temporarily"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_020",
+    "name": "Clove",
+    "scientific_name": "Syzygium aromaticum (Linn.) Merr. & L.M.Perry",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Thirst Disorders (Trishna) - variant 18",
+        "features": [
+          "tremors",
+          "numbness",
+          "pain radiating down a limb",
+          "memory issues"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 20",
+          "reference": "Verse 20"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid suppression of natural urges"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_021",
+    "name": "Sandalwood, Manjistha",
+    "scientific_name": "Santalum album Linn., Rubia cordifolia Linn.",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Ear Disorders (Karna Roga)",
+        "features": [
+          "tremors",
+          "numbness",
+          "pain radiating down a limb",
+          "memory issues"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 21",
+          "reference": "Verse 21"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid sun exposure"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_022",
+    "name": "Manjistha, Triphala",
+    "scientific_name": "Rubia cordifolia Linn., Emblica officinalis, Terminalia chebula, Terminalia bellirica",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Jaundice (Kamala) - variant 5",
+        "features": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 22",
+          "reference": "Verse 22"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_023",
+    "name": "Bakuchi",
+    "scientific_name": "Psoralea corylifolia Linn.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Obesity (Sthaulya)",
+        "features": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 23",
+          "reference": "Verse 23"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_024",
+    "name": "Haridra",
+    "scientific_name": "Curcuma longa Linn.",
+    "categories": [
+      "oral",
+      "teeth"
+    ],
+    "indications": [
+      {
+        "symptom": "Hernia",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 24",
+          "reference": "Verse 24"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid sun exposure"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_025",
+    "name": "Ginger, Mustā",
+    "scientific_name": "Zingiber officinale Roxb., Cyperus rotundus Linn.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Hiccup (Hikka)",
+        "features": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 25",
+          "reference": "Verse 25"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid spicy/heavy foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_026",
+    "name": "Guduchi, Aloe vera",
+    "scientific_name": "Tinospora cordifolia (Willd.) Miers., Aloe barbadensis Miller",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Ear Disorders (Karna Roga) - variant 20",
+        "features": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 26",
+          "reference": "Verse 26"
+        }
+      }
+    ],
+    "contraindications": [
+      "No oil massage during acute fever"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_027",
+    "name": "Clove",
+    "scientific_name": "Syzygium aromaticum (Linn.) Merr. & L.M.Perry",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Cold (Shitaka)",
+        "features": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 27",
+          "reference": "Verse 27"
+        }
+      }
+    ],
+    "contraindications": [
+      "No oil massage during acute fever"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_028",
+    "name": "Bibhitaki, Kutki",
+    "scientific_name": "Terminalia bellirica Roxb., Picrorhiza kurroa Royle ex Benth.",
+    "categories": [
+      "ent"
+    ],
+    "indications": [
+      {
+        "symptom": "Food Allergies & Parasites",
+        "features": [
+          "sore throat",
+          "swollen tonsils",
+          "difficulty swallowing"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 28",
+          "reference": "Verse 28"
+        }
+      }
+    ],
+    "contraindications": [
+      "No oil massage during acute fever"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_029",
+    "name": "Coriander, Ginger, Cardamom",
+    "scientific_name": "Coriandrum sativum Linn., Zingiber officinale Roxb., Elettaria cardamomum (L.) Maton",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Childbirth complications",
+        "features": [
+          "erectile dysfunction",
+          "premature ejaculation",
+          "pelvic pain"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 1",
+          "reference": "Verse 29"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_030",
+    "name": "Guduchi, Ginger",
+    "scientific_name": "Tinospora cordifolia (Willd.) Miers., Zingiber officinale Roxb.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Cold (Shitaka)",
+        "features": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 2",
+          "reference": "Verse 30"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_031",
+    "name": "Bakuchi",
+    "scientific_name": "Psoralea corylifolia Linn.",
+    "categories": [
+      "circulatory"
+    ],
+    "indications": [
+      {
+        "symptom": "Bleeding (Raktapitta)",
+        "features": [
+          "palpitations",
+          "chest pain",
+          "breathlessness on exertion",
+          "swelling in legs"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 3",
+          "reference": "Verse 31"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid dairy temporarily"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_032",
+    "name": "Arjuna, Guduchi, Brahmi",
+    "scientific_name": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn., Tinospora cordifolia (Willd.) Miers., Bacopa monnieri Linn.",
+    "categories": [
+      "metabolic"
+    ],
+    "indications": [
+      {
+        "symptom": "HIV/AIDS (supportive)",
+        "features": [
+          "edema",
+          "electrolyte imbalance",
+          "sluggishness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 4",
+          "reference": "Verse 32"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid alcohol and excess salt"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_033",
+    "name": "Manjistha",
+    "scientific_name": "Rubia cordifolia Linn.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Urinary Disorders (Mutrakriccha)",
+        "features": [
+          "constipation",
+          "hard stools",
+          "abdominal distension",
+          "low appetite"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 5",
+          "reference": "Verse 33"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_034",
+    "name": "Bhringraj, Ashwagandha",
+    "scientific_name": "Eclipta alba (L.) Hassk., Withania somnifera Dunal",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Migraines",
+        "features": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 6",
+          "reference": "Verse 34"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_035",
+    "name": "Coriander, Bakuchi, Bibhitaki",
+    "scientific_name": "Coriandrum sativum Linn., Psoralea corylifolia Linn., Terminalia bellirica Roxb.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "TB (Yakshma)",
+        "features": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 7",
+          "reference": "Verse 35"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_036",
+    "name": "Haritaki, Guduchi",
+    "scientific_name": "Terminalia chebula Retz., Tinospora cordifolia (Willd.) Miers.",
+    "categories": [
+      "ent"
+    ],
+    "indications": [
+      {
+        "symptom": "Herpes Zoster (Visarpa)",
+        "features": [
+          "ear pain",
+          "decreased hearing",
+          "discharge from ear",
+          "tinnitus"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 8",
+          "reference": "Verse 36"
+        }
+      }
+    ],
+    "contraindications": [
+      "No oil massage during acute fever"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_037",
+    "name": "Turmeric, Sandalwood, Ginger",
+    "scientific_name": "Curcuma longa Linn., Santalum album Linn., Zingiber officinale Roxb.",
+    "categories": [
+      "urinary"
+    ],
+    "indications": [
+      {
+        "symptom": "Diabetes (Madhumeha)",
+        "features": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 9",
+          "reference": "Verse 37"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_038",
+    "name": "Cardamom, Clove, Cinnamon",
+    "scientific_name": "Elettaria cardamomum (L.) Maton, Syzygium aromaticum (Linn.) Merr. & L.M.Perry, Cinnamomum verum J.Presl",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Food Allergies & Parasites",
+        "features": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 10",
+          "reference": "Verse 38"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_039",
+    "name": "Khadira, Ginger, Gokshura",
+    "scientific_name": "Acacia catechu (Linn.f.) Willd., Zingiber officinale Roxb., Tribulus terrestris Linn.",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Outer Healing",
+        "features": [
+          "painful intercourse",
+          "recurrent infections",
+          "hormonal imbalance"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 11",
+          "reference": "Verse 39"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_040",
+    "name": "Shatavari",
+    "scientific_name": "Asparagus racemosus Willd.",
+    "categories": [
+      "ent"
+    ],
+    "indications": [
+      {
+        "symptom": "Multiple Sclerosis-like",
+        "features": [
+          "nasal congestion",
+          "loss of smell",
+          "epistaxis",
+          "sinusitis"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 12",
+          "reference": "Verse 40"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_041",
+    "name": "Khadira",
+    "scientific_name": "Acacia catechu (Linn.f.) Willd.",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "Gout (Vatarakta)",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 13",
+          "reference": "Verse 41"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_042",
+    "name": "Haritaki, Licorice (Yashtimadhu)",
+    "scientific_name": "Terminalia chebula Retz., Glycyrrhiza glabra Linn.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Dermatoses",
+        "features": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 14",
+          "reference": "Verse 42"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid dairy temporarily"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_043",
+    "name": "Cinnamon, Gokshura",
+    "scientific_name": "Cinnamomum verum J.Presl, Tribulus terrestris Linn.",
+    "categories": [
+      "urinary"
+    ],
+    "indications": [
+      {
+        "symptom": "Meningitis-like",
+        "features": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 15",
+          "reference": "Verse 43"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid sun exposure"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_044",
+    "name": "Guduchi, Haritaki, Neem",
+    "scientific_name": "Tinospora cordifolia (Willd.) Miers., Terminalia chebula Retz., Azadirachta indica A. Juss.",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "Arthritis (Sandhivaata)",
+        "features": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 16",
+          "reference": "Verse 44"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_045",
+    "name": "Amalaki (Amla)",
+    "scientific_name": "Emblica officinalis Gaertn.",
+    "categories": [
+      "general",
+      "constitutional"
+    ],
+    "indications": [
+      {
+        "symptom": "Throat Infections",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 17",
+          "reference": "Verse 45"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid dairy temporarily"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_046",
+    "name": "Bhringraj, Arjuna",
+    "scientific_name": "Eclipta alba (L.) Hassk., Terminalia arjuna (Roxb. ex DC.) Wight & Arn.",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "Arthritis (Sandhivaata)",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 18",
+          "reference": "Verse 46"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_047",
+    "name": "Pippali, Turmeric, Gokshura",
+    "scientific_name": "Piper longum Linn., Curcuma longa Linn., Tribulus terrestris Linn.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Diarrhea/Dysentery (Atisara)",
+        "features": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 19",
+          "reference": "Verse 47"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_048",
+    "name": "Ginger",
+    "scientific_name": "Zingiber officinale Roxb.",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "Gout (Vatarakta)",
+        "features": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 20",
+          "reference": "Verse 48"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_049",
+    "name": "Pippali, Cinnamon, Haridra",
+    "scientific_name": "Piper longum Linn., Cinnamomum verum J.Presl, Curcuma longa Linn.",
+    "categories": [
+      "circulatory"
+    ],
+    "indications": [
+      {
+        "symptom": "Bleeding (Raktapitta)",
+        "features": [
+          "unexplained bleeding",
+          "weakness",
+          "dizziness",
+          "fainting"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 21",
+          "reference": "Verse 49"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid strenuous exercise during acute phase"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_050",
+    "name": "Bakuchi",
+    "scientific_name": "Psoralea corylifolia Linn.",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Female Reproductive Disorders - variant 8",
+        "features": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 22",
+          "reference": "Verse 50"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_051",
+    "name": "Haritaki, Cardamom, Licorice (Yashtimadhu)",
+    "scientific_name": "Terminalia chebula Retz., Elettaria cardamomum (L.) Maton, Glycyrrhiza glabra Linn.",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Sciatica (Gridhrasi)",
+        "features": [
+          "seizures",
+          "loss of consciousness",
+          "confusion",
+          "aura before seizure"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 23",
+          "reference": "Verse 1"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid suppression of natural urges"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_052",
+    "name": "Bhringraj",
+    "scientific_name": "Eclipta alba (L.) Hassk.",
+    "categories": [
+      "immune"
+    ],
+    "indications": [
+      {
+        "symptom": "Outer Healing - variant 6",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 24",
+          "reference": "Verse 2"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid cold/raw foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_053",
+    "name": "Neem, Sandalwood",
+    "scientific_name": "Azadirachta indica A. Juss., Santalum album Linn.",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Eye Disorders (Netra Roga)",
+        "features": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 25",
+          "reference": "Verse 3"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_054",
+    "name": "Manjistha, Pippali, Arjuna",
+    "scientific_name": "Rubia cordifolia Linn., Piper longum Linn., Terminalia arjuna (Roxb. ex DC.) Wight & Arn.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Hernia - variant 17",
+        "features": [
+          "papules and pustules",
+          "oily skin",
+          "scarring",
+          "burning sensation"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 26",
+          "reference": "Verse 4"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid suppression of natural urges"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_055",
+    "name": "Bhringraj",
+    "scientific_name": "Eclipta alba (L.) Hassk.",
+    "categories": [
+      "circulatory"
+    ],
+    "indications": [
+      {
+        "symptom": "Anemia",
+        "features": [
+          "palpitations",
+          "chest pain",
+          "breathlessness on exertion",
+          "swelling in legs"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 27",
+          "reference": "Verse 5"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid strenuous exercise during acute phase"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_056",
+    "name": "Haritaki, Bakuchi",
+    "scientific_name": "Terminalia chebula Retz., Psoralea corylifolia Linn.",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "Arthritis (Sandhivaata)",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 28",
+          "reference": "Verse 6"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_057",
+    "name": "Bibhitaki, Arjuna, Haritaki",
+    "scientific_name": "Terminalia bellirica Roxb., Terminalia arjuna (Roxb. ex DC.) Wight & Arn., Terminalia chebula Retz.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Allergic Dermatitis",
+        "features": [
+          "papules and pustules",
+          "oily skin",
+          "scarring",
+          "burning sensation"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 1",
+          "reference": "Verse 7"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid alcohol and excess salt"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_058",
+    "name": "Haritaki, Haridra, Neem",
+    "scientific_name": "Terminalia chebula Retz., Curcuma longa Linn., Azadirachta indica A. Juss.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Dermatoses",
+        "features": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 2",
+          "reference": "Verse 8"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid sun exposure"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_059",
+    "name": "Bibhitaki, Haritaki, Ginger",
+    "scientific_name": "Terminalia bellirica Roxb., Terminalia chebula Retz., Zingiber officinale Roxb.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Fever (Jwara) - variant 9",
+        "features": [
+          "white depigmented patches",
+          "gradual spread",
+          "occasional itching"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 3",
+          "reference": "Verse 9"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_060",
+    "name": "Cinnamon",
+    "scientific_name": "Cinnamomum verum J.Presl",
+    "categories": [
+      "oral",
+      "teeth"
+    ],
+    "indications": [
+      {
+        "symptom": "Eye Disorders (Netra Roga)",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 4",
+          "reference": "Verse 10"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid spicy/heavy foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_061",
+    "name": "Cardamom",
+    "scientific_name": "Elettaria cardamomum (L.) Maton",
+    "categories": [
+      "urinary"
+    ],
+    "indications": [
+      {
+        "symptom": "Prostate Problems",
+        "features": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 5",
+          "reference": "Verse 11"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid sun exposure"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_062",
+    "name": "Arjuna",
+    "scientific_name": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn.",
+    "categories": [
+      "urinary"
+    ],
+    "indications": [
+      {
+        "symptom": "Diabetes (Madhumeha)",
+        "features": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 6",
+          "reference": "Verse 12"
+        }
+      }
+    ],
+    "contraindications": [
+      "No oil massage during acute fever"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_063",
+    "name": "Ashwagandha, Khadira",
+    "scientific_name": "Withania somnifera Dunal, Acacia catechu (Linn.f.) Willd.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Leukoderma (Svitra)",
+        "features": [
+          "white depigmented patches",
+          "gradual spread",
+          "occasional itching"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 7",
+          "reference": "Verse 13"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid suppression of natural urges"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_064",
+    "name": "Coriander, Sandalwood",
+    "scientific_name": "Coriandrum sativum Linn., Santalum album Linn.",
+    "categories": [
+      "urinary"
+    ],
+    "indications": [
+      {
+        "symptom": "Eye Disorders (Netra Roga)",
+        "features": [
+          "increased thirst",
+          "excessive urination",
+          "sugar in urine"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 8",
+          "reference": "Verse 14"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_065",
+    "name": "Manjistha",
+    "scientific_name": "Rubia cordifolia Linn.",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Childbirth complications - variant 12",
+        "features": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 9",
+          "reference": "Verse 15"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_066",
+    "name": "Manjistha",
+    "scientific_name": "Rubia cordifolia Linn.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Sinus Infection",
+        "features": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 10",
+          "reference": "Verse 16"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_067",
+    "name": "Neem, Coriander",
+    "scientific_name": "Azadirachta indica A. Juss., Coriandrum sativum Linn.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Herpes Zoster (Visarpa) - variant 18",
+        "features": [
+          "constipation",
+          "hard stools",
+          "abdominal distension",
+          "low appetite"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 11",
+          "reference": "Verse 17"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid dairy temporarily"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_068",
+    "name": "Bhringraj, Neem",
+    "scientific_name": "Eclipta alba (L.) Hassk., Azadirachta indica A. Juss.",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "HIV/AIDS (supportive)",
+        "features": [
+          "tremors",
+          "numbness",
+          "pain radiating down a limb",
+          "memory issues"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 12",
+          "reference": "Verse 18"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_069",
+    "name": "Triphala, Cinnamon",
+    "scientific_name": "Emblica officinalis, Terminalia chebula, Terminalia bellirica, Cinnamomum verum J.Presl",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Migraines",
+        "features": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 13",
+          "reference": "Verse 19"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid alcohol and excess salt"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_070",
+    "name": "Turmeric, Coriander",
+    "scientific_name": "Curcuma longa Linn., Coriandrum sativum Linn.",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Migraines",
+        "features": [
+          "tremors",
+          "numbness",
+          "pain radiating down a limb",
+          "memory issues"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 14",
+          "reference": "Verse 20"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid spicy/heavy foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_071",
+    "name": "Haritaki",
+    "scientific_name": "Terminalia chebula Retz.",
+    "categories": [
+      "urinary"
+    ],
+    "indications": [
+      {
+        "symptom": "Food Allergies & Parasites",
+        "features": [
+          "burning urination",
+          "frequent urination",
+          "difficulty starting stream",
+          "blood in urine"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 15",
+          "reference": "Verse 21"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_072",
+    "name": "Amalaki (Amla)",
+    "scientific_name": "Emblica officinalis Gaertn.",
+    "categories": [
+      "metabolic"
+    ],
+    "indications": [
+      {
+        "symptom": "Toxin (Ama)",
+        "features": [
+          "weight gain",
+          "fatigue",
+          "excessive hunger",
+          "bloating"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 16",
+          "reference": "Verse 22"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid spicy/heavy foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_073",
+    "name": "Gokshura, Cardamom, Triphala",
+    "scientific_name": "Tribulus terrestris Linn., Elettaria cardamomum (L.) Maton, Emblica officinalis, Terminalia chebula, Terminalia bellirica",
+    "categories": [
+      "oral",
+      "teeth"
+    ],
+    "indications": [
+      {
+        "symptom": "Elephantiasis",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 17",
+          "reference": "Verse 23"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid sun exposure"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_074",
+    "name": "Manjistha, Turmeric, Licorice (Yashtimadhu)",
+    "scientific_name": "Rubia cordifolia Linn., Curcuma longa Linn., Glycyrrhiza glabra Linn.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Tumors",
+        "features": [
+          "nausea",
+          "vomiting",
+          "sour belching",
+          "heartburn",
+          "acidity"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 18",
+          "reference": "Verse 24"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid incompatible food combinations"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_075",
+    "name": "Shatavari",
+    "scientific_name": "Asparagus racemosus Willd.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Goiter-like",
+        "features": [
+          "nausea",
+          "vomiting",
+          "sour belching",
+          "heartburn",
+          "acidity"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 19",
+          "reference": "Verse 25"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid cold/raw foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_076",
+    "name": "Shatavari",
+    "scientific_name": "Asparagus racemosus Willd.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Warts",
+        "features": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 20",
+          "reference": "Verse 26"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_077",
+    "name": "Neem, Aloe vera",
+    "scientific_name": "Azadirachta indica A. Juss., Aloe barbadensis Miller",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "Rheumatism",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 21",
+          "reference": "Verse 27"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid sun exposure"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_078",
+    "name": "Coriander, Khadira, Cinnamon",
+    "scientific_name": "Coriandrum sativum Linn., Acacia catechu (Linn.f.) Willd., Cinnamomum verum J.Presl",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Warts - variant 9",
+        "features": [
+          "itching",
+          "redness",
+          "rashes",
+          "scaling",
+          "pigmentation changes"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 22",
+          "reference": "Verse 28"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid strenuous exercise during acute phase"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_079",
+    "name": "Guduchi, Bibhitaki, Shatavari",
+    "scientific_name": "Tinospora cordifolia (Willd.) Miers., Terminalia bellirica Roxb., Asparagus racemosus Willd.",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Toxin (Ama)",
+        "features": [
+          "painful intercourse",
+          "recurrent infections",
+          "hormonal imbalance"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 23",
+          "reference": "Verse 29"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid strenuous exercise during acute phase"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_080",
+    "name": "Coriander, Shatavari",
+    "scientific_name": "Coriandrum sativum Linn., Asparagus racemosus Willd.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Hyperacidity (Amlapitta)",
+        "features": [
+          "runny nose",
+          "sneezing",
+          "sinus pressure",
+          "post-nasal drip"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 24",
+          "reference": "Verse 30"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid strenuous exercise during acute phase"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_081",
+    "name": "Triphala, Ashwagandha, Guduchi",
+    "scientific_name": "Emblica officinalis, Terminalia chebula, Terminalia bellirica, Withania somnifera Dunal, Tinospora cordifolia (Willd.) Miers.",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Infertility - variant 19",
+        "features": [
+          "erectile dysfunction",
+          "premature ejaculation",
+          "pelvic pain"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 25",
+          "reference": "Verse 31"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_082",
+    "name": "Bakuchi, Amalaki (Amla), Turmeric",
+    "scientific_name": "Psoralea corylifolia Linn., Emblica officinalis Gaertn., Curcuma longa Linn.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Tonsillitis",
+        "features": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 26",
+          "reference": "Verse 32"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid sun exposure"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_083",
+    "name": "Arjuna, Khadira, Cinnamon",
+    "scientific_name": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn., Acacia catechu (Linn.f.) Willd., Cinnamomum verum J.Presl",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Tumors",
+        "features": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 27",
+          "reference": "Verse 33"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid cold/raw foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_084",
+    "name": "Neem, Mustā, Guduchi",
+    "scientific_name": "Azadirachta indica A. Juss., Cyperus rotundus Linn., Tinospora cordifolia (Willd.) Miers.",
+    "categories": [
+      "nervous"
+    ],
+    "indications": [
+      {
+        "symptom": "Hyperacidity (Amlapitta)",
+        "features": [
+          "anxiety",
+          "insomnia",
+          "excessive worrying",
+          "dizziness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 28",
+          "reference": "Verse 34"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_085",
+    "name": "Arjuna, Coriander, Guduchi",
+    "scientific_name": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn., Coriandrum sativum Linn., Tinospora cordifolia (Willd.) Miers.",
+    "categories": [
+      "general",
+      "constitutional"
+    ],
+    "indications": [
+      {
+        "symptom": "Wounds",
+        "features": [
+          "chronic low energy",
+          "poor digestion",
+          "sleep disturbances"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 1",
+          "reference": "Verse 35"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid suppression of natural urges"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_086",
+    "name": "Turmeric, Pippali, Arjuna",
+    "scientific_name": "Curcuma longa Linn., Piper longum Linn., Terminalia arjuna (Roxb. ex DC.) Wight & Arn.",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Childbirth complications - variant 15",
+        "features": [
+          "erectile dysfunction",
+          "premature ejaculation",
+          "pelvic pain"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 2",
+          "reference": "Verse 36"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid strenuous exercise during acute phase"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_087",
+    "name": "Cardamom, Bhringraj",
+    "scientific_name": "Elettaria cardamomum (L.) Maton, Eclipta alba (L.) Hassk.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Constipation (Vibandha)",
+        "features": [
+          "constipation",
+          "hard stools",
+          "abdominal distension",
+          "low appetite"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 3",
+          "reference": "Verse 37"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_088",
+    "name": "Arjuna, Mustā",
+    "scientific_name": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn., Cyperus rotundus Linn.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Wasting (Kshaya)",
+        "features": [
+          "constipation",
+          "hard stools",
+          "abdominal distension",
+          "low appetite"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 4",
+          "reference": "Verse 38"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid incompatible food combinations"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_089",
+    "name": "Cardamom, Haridra, Manjistha",
+    "scientific_name": "Elettaria cardamomum (L.) Maton, Curcuma longa Linn., Rubia cordifolia Linn.",
+    "categories": [
+      "skin"
+    ],
+    "indications": [
+      {
+        "symptom": "Psoriasis-like conditions - variant 11",
+        "features": [
+          "white depigmented patches",
+          "gradual spread",
+          "occasional itching"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 5",
+          "reference": "Verse 39"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_090",
+    "name": "Coriander, Shatavari, Mustā",
+    "scientific_name": "Coriandrum sativum Linn., Asparagus racemosus Willd., Cyperus rotundus Linn.",
+    "categories": [
+      "oral",
+      "teeth"
+    ],
+    "indications": [
+      {
+        "symptom": "Herpes Zoster (Visarpa)",
+        "features": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 6",
+          "reference": "Verse 40"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_091",
+    "name": "Guduchi, Mustā, Triphala",
+    "scientific_name": "Tinospora cordifolia (Willd.) Miers., Cyperus rotundus Linn., Emblica officinalis, Terminalia chebula, Terminalia bellirica",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Cough (Kasa)",
+        "features": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 7",
+          "reference": "Verse 41"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_092",
+    "name": "Clove, Gokshura, Arjuna",
+    "scientific_name": "Syzygium aromaticum (Linn.) Merr. & L.M.Perry, Tribulus terrestris Linn., Terminalia arjuna (Roxb. ex DC.) Wight & Arn.",
+    "categories": [
+      "oral",
+      "teeth"
+    ],
+    "indications": [
+      {
+        "symptom": "Abscess",
+        "features": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 8",
+          "reference": "Verse 42"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_093",
+    "name": "Brahmi, Khadira",
+    "scientific_name": "Bacopa monnieri Linn., Acacia catechu (Linn.f.) Willd.",
+    "categories": [
+      "urinary"
+    ],
+    "indications": [
+      {
+        "symptom": "Fibromyalgia-like pain",
+        "features": [
+          "protein in urine",
+          "foamy urine",
+          "edema",
+          "decreased urine output"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 9",
+          "reference": "Verse 43"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid strenuous exercise during acute phase"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_094",
+    "name": "Licorice (Yashtimadhu)",
+    "scientific_name": "Glycyrrhiza glabra Linn.",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "Arthritis (Sandhivaata)",
+        "features": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 10",
+          "reference": "Verse 44"
+        }
+      }
+    ],
+    "contraindications": [
+      "No oil massage during acute fever"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_095",
+    "name": "Gokshura, Ashwagandha",
+    "scientific_name": "Tribulus terrestris Linn., Withania somnifera Dunal",
+    "categories": [
+      "reproductive"
+    ],
+    "indications": [
+      {
+        "symptom": "Multiple Sclerosis-like",
+        "features": [
+          "irregular periods",
+          "pelvic pain",
+          "infertility",
+          "discharge"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 11",
+          "reference": "Verse 45"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_096",
+    "name": "Khadira",
+    "scientific_name": "Acacia catechu (Linn.f.) Willd.",
+    "categories": [
+      "immune"
+    ],
+    "indications": [
+      {
+        "symptom": "Eye Disorders (Netra Roga)",
+        "features": [
+          "fever",
+          "fatigue",
+          "malaise",
+          "body aches"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 12",
+          "reference": "Verse 46"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_097",
+    "name": "Kutki, Ashwagandha, Ginger",
+    "scientific_name": "Picrorhiza kurroa Royle ex Benth., Withania somnifera Dunal, Zingiber officinale Roxb.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Eye Disorders (Netra Roga)",
+        "features": [
+          "nausea",
+          "vomiting",
+          "sour belching",
+          "heartburn",
+          "acidity"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 13",
+          "reference": "Verse 47"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_098",
+    "name": "Bakuchi, Mustā, Kutki",
+    "scientific_name": "Psoralea corylifolia Linn., Cyperus rotundus Linn., Picrorhiza kurroa Royle ex Benth.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "Urinary Disorders (Mutrakriccha)",
+        "features": [
+          "dry cough",
+          "hoarseness",
+          "chest pain on coughing",
+          "fever"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 14",
+          "reference": "Verse 48"
+        }
+      }
+    ],
+    "contraindications": [],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_099",
+    "name": "Sandalwood, Haritaki, Manjistha",
+    "scientific_name": "Santalum album Linn., Terminalia chebula Retz., Rubia cordifolia Linn.",
+    "categories": [
+      "urinary"
+    ],
+    "indications": [
+      {
+        "symptom": "Diabetes (Madhumeha)",
+        "features": [
+          "increased thirst",
+          "excessive urination",
+          "sugar in urine"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 15",
+          "reference": "Verse 49"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid oily foods"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_100",
+    "name": "Pippali, Mustā",
+    "scientific_name": "Piper longum Linn., Cyperus rotundus Linn.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "Ulcers - variant 15",
+        "features": [
+          "loss of appetite",
+          "bloating",
+          "belching",
+          "abdominal pain",
+          "altered bowel habits"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Adhyaya 16",
+          "reference": "Verse 50"
+        }
+      }
+    ],
+    "contraindications": [
+      "Avoid spicy/heavy foods"
+    ],
+    "incompatible_combinations": []
+  }
+]

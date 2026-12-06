@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* If you have the actual robout.otf / robout.woff2 file, place it in src/assets/fonts/ and uncomment this: */
+/*
+@font-face {
+  font-family: 'Robout';
+  src: url('./assets/fonts/Robout-Regular.woff2') format('woff2'),
+       url('./assets/fonts/Robout-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+*/
+
+@layer base {
+  body {
+    @apply bg-[#f7f5f0] text-slate-900 antialiased;
+    font-family: 'Robout', 'Space Grotesk', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Custom Robout Font Utility */
+.font-robout {
+  font-family: 'Robout', 'Space Grotesk', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Ambient Floating Background Orbs */
+@keyframes orbFloat1 {
+  0% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(30px, -40px) scale(1.1); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+@keyframes orbFloat2 {
+  0% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(-35px, 30px) scale(1.15); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+.animate-orb-1 {
+  animation: orbFloat1 10s ease-in-out infinite;
+}
+
+.animate-orb-2 {
+  animation: orbFloat2 12s ease-in-out infinite;
+}
+
+/* Message Entry Animation */
+@keyframes slideUpSpring {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+  70% {
+    transform: translateY(-2px) scale(1.005);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-message-enter {
+  animation: slideUpSpring 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Pulse Glow Animation */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(5, 150, 105, 0.25), 0 0 30px rgba(13, 148, 136, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(5, 150, 105, 0.45), 0 0 45px rgba(13, 148, 136, 0.25);
+  }
+}
+
+.animate-glow-active {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+/* Bouncing Reasoning Dots */
+@keyframes bounceDot {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-5px);
+    opacity: 1;
+  }
+}
+
+.animate-bounce-1 { animation: bounceDot 1.2s infinite ease-in-out; }
+.animate-bounce-2 { animation: bounceDot 1.2s infinite ease-in-out 0.2s; }
+.animate-bounce-3 { animation: bounceDot 1.2s infinite ease-in-out 0.4s; }
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.6);
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "Herb": "Shatavari, Triphala, Ashwagandha",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Turmeric, Kutki",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Ginger, Khadira",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu), Ginger",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Arjuna, Manjistha, Licorice (Yashtimadhu)",
+    "Treatment Type": "Dietary",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Sandalwood",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Sandalwood, Licorice (Yashtimadhu), Ginger",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid in dehydration or severe diarrhea without supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Turmeric, Clove, Bhringraj",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Not recommended in pregnancy without specialist supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Guduchi, Cinnamon, Pippali",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Guduchi",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Coriander",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Shatavari",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid during acute fever or severe indigestion (Ama stage)",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bhringraj, Guduchi",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Triphala",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Haridra, Gokshura, Bibhitaki",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid in dehydration or severe diarrhea without supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bibhitaki, Manjistha",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid excessive dry/cold foods in Vata aggravation",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid spicy, overly salty, and excessively hot foods in Pitta conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Clove",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Sandalwood, Manjistha",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Manjistha, Triphala",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Haridra",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Not recommended in pregnancy without specialist supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Ginger, Mustā",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid excessive dry/cold foods in Vata aggravation",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Guduchi, Aloe vera",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid during acute fever or severe indigestion (Ama stage)",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Clove",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bibhitaki, Kutki",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid spicy, overly salty, and excessively hot foods in Pitta conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Coriander, Ginger, Cardamom",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Guduchi, Ginger",
+    "Treatment Type": "Shamana",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Arjuna, Guduchi, Brahmi",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid during acute fever or severe indigestion (Ama stage)",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Manjistha",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bhringraj, Ashwagandha",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Coriander, Bakuchi, Bibhitaki",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Haritaki, Guduchi",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Turmeric, Sandalwood, Ginger",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid excessive dry/cold foods in Vata aggravation",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Cardamom, Clove, Cinnamon",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid spicy, overly salty, and excessively hot foods in Pitta conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Khadira, Ginger, Gokshura",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Shatavari",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Khadira",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid excessive dry/cold foods in Vata aggravation",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid excessive dry/cold foods in Vata aggravation",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Cinnamon, Gokshura",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Guduchi, Haritaki, Neem",
+    "Treatment Type": "Dietary",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Treatment Type": "Shamana",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bhringraj, Arjuna",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Pippali, Turmeric, Gokshura",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid during acute fever or severe indigestion (Ama stage)",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Ginger",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Pippali, Cinnamon, Haridra",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Haritaki, Cardamom, Licorice (Yashtimadhu)",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid in dehydration or severe diarrhea without supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bhringraj",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Neem, Sandalwood",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Manjistha, Pippali, Arjuna",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bhringraj",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Haritaki, Bakuchi",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bibhitaki, Arjuna, Haritaki",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid spicy, overly salty, and excessively hot foods in Pitta conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Haritaki, Haridra, Neem",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bibhitaki, Haritaki, Ginger",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Cinnamon",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid during acute fever or severe indigestion (Ama stage)",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Cardamom",
+    "Treatment Type": "Shamana",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Arjuna",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid during acute fever or severe indigestion (Ama stage)",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Ashwagandha, Khadira",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid excessive dry/cold foods in Vata aggravation",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Coriander, Sandalwood",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Manjistha",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid in dehydration or severe diarrhea without supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Manjistha",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Neem, Coriander",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid in dehydration or severe diarrhea without supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bhringraj, Neem",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Triphala, Cinnamon",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid spicy, overly salty, and excessively hot foods in Pitta conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Turmeric, Coriander",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Haritaki",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Gokshura, Cardamom, Triphala",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid in dehydration or severe diarrhea without supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Manjistha, Turmeric, Licorice (Yashtimadhu)",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Shatavari",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid excessive dry/cold foods in Vata aggravation",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Shatavari",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Neem, Aloe vera",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Coriander, Khadira, Cinnamon",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid spicy, overly salty, and excessively hot foods in Pitta conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Guduchi, Bibhitaki, Shatavari",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid spicy, overly salty, and excessively hot foods in Pitta conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Coriander, Shatavari",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Triphala, Ashwagandha, Guduchi",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid spicy, overly salty, and excessively hot foods in Pitta conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bakuchi, Amalaki (Amla), Turmeric",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid during acute fever or severe indigestion (Ama stage)",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Arjuna, Khadira, Cinnamon",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Neem, Mustā, Guduchi",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Arjuna, Coriander, Guduchi",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Turmeric, Pippali, Arjuna",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Cardamom, Bhringraj",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid excessive dry/cold foods in Vata aggravation",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Arjuna, Mustā",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Cardamom, Haridra, Manjistha",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid spicy, overly salty, and excessively hot foods in Pitta conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Coriander, Shatavari, Mustā",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid in dehydration or severe diarrhea without supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Guduchi, Mustā, Triphala",
+    "Treatment Type": "Lifestyle",
+    "Contraindications": "Avoid in active bleeding or severe ulcers without advice",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Clove, Gokshura, Arjuna",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Brahmi, Khadira",
+    "Treatment Type": "Dietary",
+    "Contraindications": "Avoid day-sleep in Kapha conditions",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu)",
+    "Treatment Type": "Dietary",
+    "Contraindications": "",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Gokshura, Ashwagandha",
+    "Treatment Type": "Shamana",
+    "Contraindications": "Avoid heavy/unctuous foods in Kapha excess",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Khadira",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid in dehydration or severe diarrhea without supervision",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Kutki, Ashwagandha, Ginger",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid excessive dry/cold foods in Vata aggravation",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Bakuchi, Mustā, Kutki",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid during acute fever or severe indigestion (Ama stage)",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Sandalwood, Haritaki, Manjistha",
+    "Treatment Type": "Panchakarma",
+    "Contraindications": "Avoid during acute fever or severe indigestion (Ama stage)",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  },
+  {
+    "Herb": "Pippali, Mustā",
+    "Treatment Type": "Herbal Formulation",
+    "Contraindications": "Avoid suppression of natural urges",
+    "Preventive Advice": "Maintain regular diet and routine; balance the relevant dosha; seasonal adjustments as needed"
+  }
+]

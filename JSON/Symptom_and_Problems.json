@@ -1,0 +1,547 @@
+```python
+import pandas as pd
+import json
+
+df = pd.read_excel('ayurveda_dataset.xlsx')
+
+# The user wants 100 unique records containing problem, symptoms, and herb name in a pure JSON file.
+# Let's extract 100 entries.
+records = []
+seen = set()
+
+for _, row in df.iterrows():
+    prob = str(row['Problem']).strip()
+    symp = str(row['Symptoms']).strip()
+    herb = str(row['Medicines']).strip() if pd.notna(row['Medicines']) else ""
+    
+    key = (prob, symp, herb)
+    if key not in seen and herb:
+        seen.add(key)
+        records.append({
+            "Problem": prob,
+            "Symptoms": symp,
+            "Herb": herb
+        })
+    if len(records) == 100:
+        break
+
+json_output = json.dumps(records, indent=2, ensure_ascii=False)
+with open('herbs_100.json', 'w', encoding='utf-8') as f:
+    f.write(json_output)
+
+print(f"Total entries: {len(records)}")
+
+
+```
+
+```text
+Total entries: 100
+
+
+```
+
+```json
+[
+  {
+    "Problem": "Jaundice (Kamala) - variant 9",
+    "Symptoms": "loss of appetite; bloating; belching; abdominal pain; altered bowel habits",
+    "Herb": "Shatavari, Triphala, Ashwagandha"
+  },
+  {
+    "Problem": "Migraines",
+    "Symptoms": "anxiety; insomnia; excessive worrying; dizziness",
+    "Herb": "Haritaki, Licorice (Yashtimadhu)"
+  },
+  {
+    "Problem": "Parkinson-like symptoms",
+    "Symptoms": "anxiety; insomnia; excessive worrying; dizziness",
+    "Herb": "Turmeric, Kutki"
+  },
+  {
+    "Problem": "Hiccup (Hikka)",
+    "Symptoms": "runny nose; sneezing; sinus pressure; post-nasal drip",
+    "Herb": "Ginger, Khadira"
+  },
+  {
+    "Problem": "Indigestion (Ajeerna)",
+    "Symptoms": "nausea; vomiting; sour belching; heartburn; acidity",
+    "Herb": "Licorice (Yashtimadhu), Ginger"
+  },
+  {
+    "Problem": "Epilepsy (Apasmaram)",
+    "Symptoms": "seizures; loss of consciousness; confusion; aura before seizure",
+    "Herb": "Arjuna, Manjistha, Licorice (Yashtimadhu)"
+  },
+  {
+    "Problem": "Allergic Dermatitis",
+    "Symptoms": "papules and pustules; oily skin; scarring; burning sensation",
+    "Herb": "Sandalwood"
+  },
+  {
+    "Problem": "Psoriasis-like conditions",
+    "Symptoms": "white depigmented patches; gradual spread; occasional itching",
+    "Herb": "Sandalwood, Licorice (Yashtimadhu), Ginger"
+  },
+  {
+    "Problem": "Ear Disorders (Karna Roga)",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Amalaki (Amla)"
+  },
+  {
+    "Problem": "Jaundice (Kamala)",
+    "Symptoms": "loss of appetite; bloating; belching; abdominal pain; altered bowel habits",
+    "Herb": "Turmeric, Clove, Bhringraj"
+  },
+  {
+    "Problem": "Skin Disorders (Kushta) - variant 7",
+    "Symptoms": "pain with movement; stiffness after rest; crepitus (grating sound); swelling",
+    "Herb": "Triphala, Haritaki"
+  },
+  {
+    "Problem": "Bleeding Disorders (Raktapitta)",
+    "Symptoms": "burning with urination; urgency; frequency; pelvic discomfort",
+    "Herb": "Turmeric"
+  },
+  {
+    "Problem": "Gout (Vatarakta) - variant 3",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Khadira"
+  },
+  {
+    "Problem": "Sinusitis",
+    "Symptoms": "white depigmented patches; gradual spread; occasional itching",
+    "Herb": "Ginger"
+  },
+  {
+    "Problem": "Obesity (Medoroga) - variant 1",
+    "Symptoms": "white patches (depigmentation); non-itchy; slow spreading",
+    "Herb": "Shatavari, Ashwagandha"
+  },
+  {
+    "Problem": "Indigestion (Ajeerna) - variant 5",
+    "Symptoms": "runny nose; sneezing; sinus pressure; post-nasal drip",
+    "Herb": "Haritaki, Ashwagandha"
+  },
+  {
+    "Problem": "Urinary Tract Infection (Mutrakrichra) - variant 5",
+    "Symptoms": "pain with movement; stiffness after rest; crepitus (grating sound); swelling",
+    "Herb": "Gokshura, Shatavari"
+  },
+  {
+    "Problem": "Diabetes / Metabolic (Prameha) - variant 7",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Guduchi, Kutki"
+  },
+  {
+    "Problem": "Heart Disease (Hridroga)",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Haridra, Sandalwood"
+  },
+  {
+    "Problem": "Bleeding Disorders (Raktapitta) - variant 4",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Haritaki, Amalaki (Amla)"
+  },
+  {
+    "Problem": "Acne (Mukhadushika) - variant 8",
+    "Symptoms": "pain with movement; stiffness after rest; crepitus (grating sound); swelling",
+    "Herb": "Shatavari, Amalaki (Amla), Arjuna"
+  },
+  {
+    "Problem": "Hemorrhoids (Arshas)",
+    "Symptoms": "burning with urination; urgency; frequency; pelvic discomfort",
+    "Herb": "Shatavari, Haritaki"
+  },
+  {
+    "Problem": "Cough (Kasa) - variant 6",
+    "Symptoms": "tremors at rest; muscle stiffness/rigidity; bradykinesia (slowed movement); balance problems",
+    "Herb": "Licorice (Yashtimadhu)"
+  },
+  {
+    "Problem": "Fever (Jwara)",
+    "Symptoms": "burning with urination; urgency; frequency; pelvic discomfort",
+    "Herb": "Arjuna"
+  },
+  {
+    "Problem": "Indigestion (Ajeerna) - variant 7",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Ginger, Turmeric"
+  },
+  {
+    "Problem": "Cough (Kasa) - variant 9",
+    "Symptoms": "runny nose; sneezing; sinus pressure; post-nasal drip",
+    "Herb": "Neem, Cardamom, Turmeric"
+  },
+  {
+    "Problem": "Hiccup (Hikka) - variant 3",
+    "Symptoms": "loss of appetite; bloating; belching; abdominal pain; altered bowel habits",
+    "Herb": "Licorice (Yashtimadhu), Turmeric"
+  },
+  {
+    "Problem": "Hiccup (Hikka) - variant 4",
+    "Symptoms": "white patches (depigmentation); non-itchy; slow spreading",
+    "Herb": "Haritaki"
+  },
+  {
+    "Problem": "Asthma / Breathing (Shwasa) - variant 4",
+    "Symptoms": "runny nose; sneezing; sinus pressure; post-nasal drip",
+    "Herb": "Ashwagandha, Ginger, Triphala"
+  },
+  {
+    "Problem": "Cough (Kasa)",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Arjuna"
+  },
+  {
+    "Problem": "Urinary Tract Infection (Mutrakrichra) - variant 7",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Shatavari, Manjistha"
+  },
+  {
+    "Problem": "Hiccup (Hikka) - variant 7",
+    "Symptoms": "excessive urination; increased thirst; fatigue; unexplained weight loss",
+    "Herb": "Cinnamon, Haritaki"
+  },
+  {
+    "Problem": "Epilepsy (Apasmaram) - variant 7",
+    "Symptoms": "excessive urination; increased thirst; fatigue; unexplained weight loss",
+    "Herb": "Haritaki, Brahmi, Amalaki (Amla)"
+  },
+  {
+    "Problem": "Asthma / Breathing (Shwasa) - variant 6",
+    "Symptoms": "fatigue; cold sensitivity; constipation; dry skin; weight gain",
+    "Herb": "Turmeric, Khadira"
+  },
+  {
+    "Problem": "Eczema (Vicharchika)",
+    "Symptoms": "seizures; loss of consciousness; confusion; aura before seizure",
+    "Herb": "Haritaki"
+  },
+  {
+    "Problem": "Diarrhea (Atisara)",
+    "Symptoms": "yellowish skin and eyes; dark urine; pale stools; fatigue; nausea",
+    "Herb": "Amalaki (Amla)"
+  },
+  {
+    "Problem": "Skin Disorders (Kushta)",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Manjistha, Turmeric, Ginger"
+  },
+  {
+    "Problem": "Migraines - variant 2",
+    "Symptoms": "anxiety; insomnia; excessive worrying; dizziness",
+    "Herb": "Gokshura, Haritaki, Amalaki (Amla)"
+  },
+  {
+    "Problem": "Acne (Mukhadushika) - variant 4",
+    "Symptoms": "tremors at rest; muscle stiffness/rigidity; bradykinesia (slowed movement); balance problems",
+    "Herb": "Triphala, Licorice (Yashtimadhu)"
+  },
+  {
+    "Problem": "Gout (Vatarakta)",
+    "Symptoms": "loss of appetite; bloating; belching; abdominal pain; altered bowel habits",
+    "Herb": "Ashwagandha, Guduchi"
+  },
+  {
+    "Problem": "Epilepsy (Apasmaram) - variant 6",
+    "Symptoms": "tremors at rest; muscle stiffness/rigidity; bradykinesia (slowed movement); balance problems",
+    "Herb": "Haritaki, Amalaki (Amla)"
+  },
+  {
+    "Problem": "Hemorrhoids (Arshas) - variant 7",
+    "Symptoms": "white depigmented patches; gradual spread; occasional itching",
+    "Herb": "Pippali"
+  },
+  {
+    "Problem": "Diabetes / Metabolic (Prameha) - variant 6",
+    "Symptoms": "severe joint pain (often big toe); swelling; redness; warmth",
+    "Herb": "Bakuchi"
+  },
+  {
+    "Problem": "Gout (Vatarakta) - variant 9",
+    "Symptoms": "burning with urination; urgency; frequency; pelvic discomfort",
+    "Herb": "Kutki"
+  },
+  {
+    "Problem": "Osteoarthritis (Sandhivata)",
+    "Symptoms": "dry or productive cough; throat irritation; chest discomfort",
+    "Herb": "Shatavari, Ashwagandha"
+  },
+  {
+    "Problem": "Migraines - variant 8",
+    "Symptoms": "papules and pustules; oily skin; scarring; burning sensation",
+    "Herb": "Manjistha"
+  },
+  {
+    "Problem": "Parkinson-like symptoms - variant 9",
+    "Symptoms": "pain with movement; stiffness after rest; crepitus (grating sound); swelling",
+    "Herb": "Clove"
+  },
+  {
+    "Problem": "Obesity (Medoroga) - variant 7",
+    "Symptoms": "shortness of breath; wheezing; chest tightness; chronic cough",
+    "Herb": "Gokshura, Ashwagandha"
+  },
+  {
+    "Problem": "Eczema (Vicharchika) - variant 6",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Ashwagandha, Arjuna"
+  },
+  {
+    "Problem": "Allergic Dermatitis - variant 8",
+    "Symptoms": "yellowish skin and eyes; dark urine; pale stools; fatigue; nausea",
+    "Herb": "Manjistha, Turmeric"
+  },
+  {
+    "Problem": "Obesity (Medoroga) - variant 9",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Triphala, Licorice (Yashtimadhu)"
+  },
+  {
+    "Problem": "Eczema (Vicharchika) - variant 5",
+    "Symptoms": "fatigue; cold sensitivity; constipation; dry skin; weight gain",
+    "Herb": "Shatavari, Ashwagandha"
+  },
+  {
+    "Problem": "Psoriasis-like conditions - variant 6",
+    "Symptoms": "ear pain; discharge; reduced hearing; ringing/tinnitus",
+    "Herb": "Bakuchi, Turmeric, Haridra"
+  },
+  {
+    "Problem": "Allergic Dermatitis - variant 9",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Gokshura, Haritaki"
+  },
+  {
+    "Problem": "Anxiety & Insomnia (Manovaha Srotas) - variant 5",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Gokshura, Triphala, Ashwagandha"
+  },
+  {
+    "Problem": "Epilepsy (Apasmaram) - variant 9",
+    "Symptoms": "dry or productive cough; throat irritation; chest discomfort",
+    "Herb": "Arjuna, Amalaki (Amla)"
+  },
+  {
+    "Problem": "Sinusitis - variant 9",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Arjuna"
+  },
+  {
+    "Problem": "Hypothyroid-like presentation",
+    "Symptoms": "white patches (depigmentation); non-itchy; slow spreading",
+    "Herb": "Pippali"
+  },
+  {
+    "Problem": "Rheumatoid Arthritis (Amavata) - variant 6",
+    "Symptoms": "severe joint pain (often big toe); swelling; redness; warmth",
+    "Herb": "Gokshura"
+  },
+  {
+    "Problem": "Sinusitis - variant 8",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Turmeric, Ashwagandha"
+  },
+  {
+    "Problem": "Urinary Tract Infection (Mutrakrichra) - variant 8",
+    "Symptoms": "painful defecation; bleeding per rectum; itching; swelling",
+    "Herb": "Clove"
+  },
+  {
+    "Problem": "Sinusitis - variant 4",
+    "Symptoms": "yellowish skin and eyes; dark urine; pale stools; fatigue; nausea",
+    "Herb": "Haritaki"
+  },
+  {
+    "Problem": "Vitiligo / Leucoderma (Shvitra) - variant 3",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Brahmi"
+  },
+  {
+    "Problem": "Hypothyroid-like presentation - variant 2",
+    "Symptoms": "yellowish skin and eyes; dark urine; pale stools; fatigue; nausea",
+    "Herb": "Shatavari, Ashwagandha"
+  },
+  {
+    "Problem": "Anxiety & Insomnia (Manovaha Srotas) - variant 6",
+    "Symptoms": "pain with movement; stiffness after rest; crepitus (grating sound); swelling",
+    "Herb": "Guduchi, Kutki"
+  },
+  {
+    "Problem": "Fever (Jwara) - variant 8",
+    "Symptoms": "ear pain; discharge; reduced hearing; ringing/tinnitus",
+    "Herb": "Shatavari, Gokshura"
+  },
+  {
+    "Problem": "Ear Disorders (Karna Roga) - variant 9",
+    "Symptoms": "fatigue; cold sensitivity; constipation; dry skin; weight gain",
+    "Herb": "Bakuchi"
+  },
+  {
+    "Problem": "Asthma / Breathing (Shwasa) - variant 8",
+    "Symptoms": "fatigue; cold sensitivity; constipation; dry skin; weight gain",
+    "Herb": "Neem, Sandalwood"
+  },
+  {
+    "Problem": "Rheumatoid Arthritis (Amavata) - variant 9",
+    "Symptoms": "red, itchy, scaly patches; dry cracked skin; bleeding; thickening",
+    "Herb": "Haritaki, Ashwagandha"
+  },
+  {
+    "Problem": "Migraines - variant 7",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Bakuchi"
+  },
+  {
+    "Problem": "Ear Disorders (Karna Roga) - variant 4",
+    "Symptoms": "joint pain (multiple joints); morning stiffness >1hr; swelling; warmth",
+    "Herb": "Arjuna"
+  },
+  {
+    "Problem": "Allergic Dermatitis - variant 4",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Shatavari"
+  },
+  {
+    "Problem": "Diarrhea (Atisara) - variant 5",
+    "Symptoms": "loss of appetite; bloating; belching; abdominal pain; altered bowel habits",
+    "Herb": "Haritaki, Guduchi"
+  },
+  {
+    "Problem": "Skin Disorders (Kushta) - variant 5",
+    "Symptoms": "pain with movement; stiffness after rest; crepitus (grating sound); swelling",
+    "Herb": "Ginger, Turmeric"
+  },
+  {
+    "Problem": "Anxiety & Insomnia (Manovaha Srotas) - variant 8",
+    "Symptoms": "frequent loose stools; abdominal cramps; dehydration; urgency",
+    "Herb": "Licorice (Yashtimadhu)"
+  },
+  {
+    "Problem": "Diabetes / Metabolic (Prameha) - variant 8",
+    "Symptoms": "burning with urination; urgency; frequency; pelvic discomfort",
+    "Herb": "Arjuna, Ashwagandha"
+  },
+  {
+    "Problem": "Fever (Jwara) - variant 9",
+    "Symptoms": "dry or productive cough; throat irritation; chest discomfort",
+    "Herb": "Triphala, Licorice (Yashtimadhu)"
+  },
+  {
+    "Problem": "Vitiligo / Leucoderma (Shvitra) - variant 6",
+    "Symptoms": "fever; fatigue; malaise; body aches",
+    "Herb": "Bakuchi"
+  },
+  {
+    "Problem": "Gout (Vatarakta) - variant 8",
+    "Symptoms": "severe joint pain (often big toe); swelling; redness; warmth",
+    "Herb": "Gokshura, Ashwagandha"
+  },
+  {
+    "Problem": "Bleeding Disorders (Raktapitta) - variant 6",
+    "Symptoms": "burning with urination; urgency; frequency; pelvic discomfort",
+    "Herb": "Guduchi, Kutki"
+  },
+  {
+    "Problem": "Allergic Dermatitis - variant 5",
+    "Symptoms": "seizures; loss of consciousness; confusion; aura before seizure",
+    "Herb": "Ginger, Shatavari"
+  },
+  {
+    "Problem": "Indigestion (Ajeerna) - variant 8",
+    "Symptoms": "tremors at rest; muscle stiffness/rigidity; bradykinesia (slowed movement); balance problems",
+    "Herb": "Shatavari, Triphala"
+  },
+  {
+    "Problem": "Rheumatoid Arthritis (Amavata) - variant 8",
+    "Symptoms": "fatigue; cold sensitivity; constipation; dry skin; weight gain",
+    "Herb": "Arjuna"
+  },
+  {
+    "Problem": "Hiccup (Hikka) - variant 8",
+    "Symptoms": "yellowish skin and eyes; dark urine; pale stools; fatigue; nausea",
+    "Herb": "Haritaki, Ashwagandha"
+  },
+  {
+    "Problem": "Parkinson-like symptoms - variant 8",
+    "Symptoms": "runny nose; sneezing; sinus pressure; post-nasal drip",
+    "Herb": "Haritaki, Ashwagandha"
+  },
+  {
+    "Problem": "Psoriasis-like conditions - variant 9",
+    "Symptoms": "red, itchy, scaly patches; dry cracked skin; bleeding; thickening",
+    "Herb": "Neem, Sandalwood"
+  },
+  {
+    "Problem": "Diarrhea (Atisara) - variant 7",
+    "Symptoms": "fatigue; cold sensitivity; constipation; dry skin; weight gain",
+    "Herb": "Khadira"
+  },
+  {
+    "Problem": "Acne (Mukhadushika) - variant 7",
+    "Symptoms": "dry or productive cough; throat irritation; chest discomfort",
+    "Herb": "Haritaki"
+  },
+  {
+    "Problem": "Diarrhea (Atisara) - variant 6",
+    "Symptoms": "dry or productive cough; throat irritation; chest discomfort",
+    "Herb": "Triphala"
+  },
+  {
+    "Problem": "Diabetes / Metabolic (Prameha) - variant 5",
+    "Symptoms": "tremors at rest; muscle stiffness/rigidity; bradykinesia (slowed movement); balance problems",
+    "Herb": "Turmeric, Triphala"
+  },
+  {
+    "Problem": "Osteoarthritis (Sandhivata) - variant 8",
+    "Symptoms": "yellowish skin and eyes; dark urine; pale stools; fatigue; nausea",
+    "Herb": "Shatavari, Gokshura"
+  },
+  {
+    "Problem": "Skin Disorders (Kushta) - variant 4",
+    "Symptoms": "shortness of breath; wheezing; chest tightness; chronic cough",
+    "Herb": "Triphala, Licorice (Yashtimadhu)"
+  },
+  {
+    "Problem": "Hemorrhoids (Arshas) - variant 9",
+    "Symptoms": "shortness of breath; wheezing; chest tightness; chronic cough",
+    "Herb": "Bakuchi"
+  },
+  {
+    "Problem": "Hypothyroid-like presentation - variant 9",
+    "Symptoms": "ear pain; discharge; reduced hearing; ringing/tinnitus",
+    "Herb": "Haritaki"
+  },
+  {
+    "Problem": "Diarrhea (Atisara) - variant 8",
+    "Symptoms": "dry or productive cough; throat irritation; chest discomfort",
+    "Herb": "Bakuchi"
+  },
+  {
+    "Problem": "Heart Disease (Hridroga) - variant 8",
+    "Symptoms": "weight gain; sluggishness; shortness of breath on exertion; lethargy",
+    "Herb": "Haritaki"
+  },
+  {
+    "Problem": "Hypothyroid-like presentation - variant 7",
+    "Symptoms": "runny nose; sneezing; sinus pressure; post-nasal drip",
+    "Herb": "Haritaki"
+  },
+  {
+    "Problem": "Bleeding Disorders (Raktapitta) - variant 8",
+    "Symptoms": "tremors at rest; muscle stiffness/rigidity; bradykinesia (slowed movement); balance problems",
+    "Herb": "Gokshura, Shatavari"
+  },
+  {
+    "Problem": "Acne (Mukhadushika) - variant 5",
+    "Symptoms": "fatigue; cold sensitivity; constipation; dry skin; weight gain",
+    "Herb": "Turmeric, Amalaki (Amla)"
+  },
+  {
+    "Problem": "Parkinson-like symptoms - variant 6",
+    "Symptoms": "burning with urination; urgency; frequency; pelvic discomfort",
+    "Herb": "Licorice (Yashtimadhu)"
+  }
+]
+
+```

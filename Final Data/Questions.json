@@ -1,0 +1,562 @@
+[
+  {
+    "Herb": "Shatavari, Triphala, Ashwagandha",
+    "disambiguations": {
+      "vague_jaundice_kamala": {
+        "starting_question": "q_jaundice_kamala_nature",
+        "questions": {
+          "q_jaundice_kamala_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Jaundice (Kamala)?",
+            "options": {
+              "predominantly_loss_of_appetite": "q_jaundice_kamala_primary",
+              "predominantly_bloating": "q_jaundice_kamala_secondary"
+            }
+          },
+          "q_jaundice_kamala_primary": {
+            "question": "Is your condition primarily presenting with severe loss of appetite accompanied by belching?",
+            "options": {
+              "yes": "loss of appetite",
+              "no": "bloating"
+            },
+            "resolves_to_symptom": "loss of appetite"
+          },
+          "q_jaundice_kamala_secondary": {
+            "question": "Is the presentation dominated by acute bloating that worsens under physical or dietary strain?",
+            "options": {
+              "yes": "bloating",
+              "no": "loss of appetite"
+            },
+            "resolves_to_symptom": "bloating"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "jaundice_kamala_pitta_cold_clash",
+        "conflicting_symptoms": [
+          "loss of appetite",
+          "cold digestive collapse / excessive chills"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Acute Pitta inflammatory heat with loss of appetite reported simultaneously with cold digestive collapse / excessive chills. Heating remedies aggravate inflammatory irritation, while cold carminatives aggravate lower metabolic decline.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Jaundice (Kamala)?",
+          "options": {
+            "Acute Loss Of Appetite": {
+              "retain": "loss of appetite",
+              "purge": "cold digestive collapse / excessive chills"
+            },
+            "Opposing Cold Digestive Collapse / Excessive Chills": {
+              "retain": "cold digestive collapse / excessive chills",
+              "purge": "loss of appetite"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "disambiguations": {
+      "vague_migraines": {
+        "starting_question": "q_migraines_nature",
+        "questions": {
+          "q_migraines_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Migraines?",
+            "options": {
+              "predominantly_anxiety": "q_migraines_primary",
+              "predominantly_insomnia": "q_migraines_secondary"
+            }
+          },
+          "q_migraines_primary": {
+            "question": "Is your condition primarily presenting with severe anxiety accompanied by excessive worrying?",
+            "options": {
+              "yes": "anxiety",
+              "no": "insomnia"
+            },
+            "resolves_to_symptom": "anxiety"
+          },
+          "q_migraines_secondary": {
+            "question": "Is the presentation dominated by acute insomnia that worsens under physical or mental strain?",
+            "options": {
+              "yes": "insomnia",
+              "no": "anxiety"
+            },
+            "resolves_to_symptom": "insomnia"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "migraines_pitta_cold_clash",
+        "conflicting_symptoms": [
+          "anxiety",
+          "cold digestive collapse / excessive chills"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Acute Vata-Pitta inflammatory tension with anxiety reported simultaneously with cold digestive collapse / excessive chills.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Migraines?",
+          "options": {
+            "Acute Anxiety": {
+              "retain": "anxiety",
+              "purge": "cold digestive collapse / excessive chills"
+            },
+            "Opposing Cold Digestive Collapse": {
+              "retain": "cold digestive collapse / excessive chills",
+              "purge": "anxiety"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "Herb": "Turmeric, Kutki",
+    "disambiguations": {
+      "vague_parkinson_like_symptoms": {
+        "starting_question": "q_parkinson_like_symptoms_nature",
+        "questions": {
+          "q_parkinson_like_symptoms_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Parkinson-like symptoms?",
+            "options": {
+              "predominantly_anxiety": "q_parkinson_like_symptoms_primary",
+              "predominantly_insomnia": "q_parkinson_like_symptoms_secondary"
+            }
+          },
+          "q_parkinson_like_symptoms_primary": {
+            "question": "Is your condition primarily presenting with severe anxiety accompanied by dizziness?",
+            "options": {
+              "yes": "anxiety",
+              "no": "insomnia"
+            },
+            "resolves_to_symptom": "anxiety"
+          },
+          "q_parkinson_like_symptoms_secondary": {
+            "question": "Is the presentation dominated by acute insomnia that disrupts daily motor coordination?",
+            "options": {
+              "yes": "insomnia",
+              "no": "anxiety"
+            },
+            "resolves_to_symptom": "insomnia"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "parkinson_like_symptoms_kapha_dry_clash",
+        "conflicting_symptoms": [
+          "anxiety",
+          "acute dry unctuous depletion / severe burning heat"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Vata-Kapha stagnation presenting with anxiety reported alongside acute dry unctuous depletion / severe burning heat.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Parkinson-like symptoms?",
+          "options": {
+            "Acute Anxiety": {
+              "retain": "anxiety",
+              "purge": "acute dry unctuous depletion / severe burning heat"
+            },
+            "Opposing Depletion Heat": {
+              "retain": "acute dry unctuous depletion / severe burning heat",
+              "purge": "anxiety"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "Herb": "Ginger, Khadira",
+    "disambiguations": {
+      "vague_hiccup_hikka": {
+        "starting_question": "q_hiccup_hikka_nature",
+        "questions": {
+          "q_hiccup_hikka_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Hiccup (Hikka)?",
+            "options": {
+              "predominantly_runny_nose": "q_hiccup_hikka_primary",
+              "predominantly_sneezing": "q_hiccup_hikka_secondary"
+            }
+          },
+          "q_hiccup_hikka_primary": {
+            "question": "Is your condition primarily presenting with severe runny nose accompanied by sinus pressure?",
+            "options": {
+              "yes": "runny nose",
+              "no": "sneezing"
+            },
+            "resolves_to_symptom": "runny nose"
+          },
+          "q_hiccup_hikka_secondary": {
+            "question": "Is the presentation dominated by acute sneezing that triggers diaphragmatic spasms?",
+            "options": {
+              "yes": "sneezing",
+              "no": "runny nose"
+            },
+            "resolves_to_symptom": "sneezing"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "hiccup_hikka_vata_damp_clash",
+        "conflicting_symptoms": [
+          "runny nose",
+          "heavy mucus congestion / excessive damp sluggishness"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Vata spasmodic airflow presenting with runny nose reported alongside heavy mucus congestion / excessive damp sluggishness.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Hiccup (Hikka)?",
+          "options": {
+            "Acute Runny Nose": {
+              "retain": "runny nose",
+              "purge": "heavy mucus congestion / excessive damp sluggishness"
+            },
+            "Opposing Damp Sluggishness": {
+              "retain": "heavy mucus congestion / excessive damp sluggishness",
+              "purge": "runny nose"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu), Ginger",
+    "disambiguations": {
+      "vague_indigestion_ajeerna": {
+        "starting_question": "q_indigestion_ajeerna_nature",
+        "questions": {
+          "q_indigestion_ajeerna_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Indigestion (Ajeerna)?",
+            "options": {
+              "predominantly_nausea": "q_indigestion_ajeerna_primary",
+              "predominantly_vomiting": "q_indigestion_ajeerna_secondary"
+            }
+          },
+          "q_indigestion_ajeerna_primary": {
+            "question": "Is your condition primarily presenting with severe nausea accompanied by sour belching?",
+            "options": {
+              "yes": "nausea",
+              "no": "vomiting"
+            },
+            "resolves_to_symptom": "nausea"
+          },
+          "q_indigestion_ajeerna_secondary": {
+            "question": "Is the presentation dominated by acute vomiting and sharp burning acidity after eating?",
+            "options": {
+              "yes": "vomiting",
+              "no": "nausea"
+            },
+            "resolves_to_symptom": "vomiting"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "indigestion_ajeerna_pitta_cold_clash",
+        "conflicting_symptoms": [
+          "nausea",
+          "cold digestive collapse / excessive chills"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Acute Pitta hyperacidity presenting with nausea reported simultaneously with cold digestive collapse.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Indigestion (Ajeerna)?",
+          "options": {
+            "Acute Nausea": {
+              "retain": "nausea",
+              "purge": "cold digestive collapse / excessive chills"
+            },
+            "Opposing Cold Digestive Collapse": {
+              "retain": "cold digestive collapse / excessive chills",
+              "purge": "nausea"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "Herb": "Arjuna, Manjistha, Licorice (Yashtimadhu)",
+    "disambiguations": {
+      "vague_epilepsy_apasmaram": {
+        "starting_question": "q_epilepsy_apasmaram_nature",
+        "questions": {
+          "q_epilepsy_apasmaram_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Epilepsy (Apasmaram)?",
+            "options": {
+              "predominantly_seizures": "q_epilepsy_apasmaram_primary",
+              "predominantly_loss_of_consciousness": "q_epilepsy_apasmaram_secondary"
+            }
+          },
+          "q_epilepsy_apasmaram_primary": {
+            "question": "Is your condition primarily presenting with motor seizures preceded by sensory aura?",
+            "options": {
+              "yes": "seizures",
+              "no": "loss of consciousness"
+            },
+            "resolves_to_symptom": "seizures"
+          },
+          "q_epilepsy_apasmaram_secondary": {
+            "question": "Is the presentation dominated by acute loss of consciousness followed by prolonged confusion?",
+            "options": {
+              "yes": "loss of consciousness",
+              "no": "seizures"
+            },
+            "resolves_to_symptom": "loss of consciousness"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "epilepsy_apasmaram_vata_damp_clash",
+        "conflicting_symptoms": [
+          "seizures",
+          "heavy mucus congestion / excessive damp sluggishness"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Vata neurological hyperactivity presenting with seizures reported alongside excessive damp sluggishness.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Epilepsy (Apasmaram)?",
+          "options": {
+            "Acute Seizures": {
+              "retain": "seizures",
+              "purge": "heavy mucus congestion / excessive damp sluggishness"
+            },
+            "Opposing Excessive Dampness": {
+              "retain": "heavy mucus congestion / excessive damp sluggishness",
+              "purge": "seizures"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "Herb": "Sandalwood",
+    "disambiguations": {
+      "vague_allergic_dermatitis": {
+        "starting_question": "q_allergic_dermatitis_nature",
+        "questions": {
+          "q_allergic_dermatitis_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Allergic Dermatitis?",
+            "options": {
+              "predominantly_papules_and_pustules": "q_allergic_dermatitis_primary",
+              "predominantly_oily_skin": "q_allergic_dermatitis_secondary"
+            }
+          },
+          "q_allergic_dermatitis_primary": {
+            "question": "Is your condition primarily presenting with inflamed papules and pustules with burning sensation?",
+            "options": {
+              "yes": "papules and pustules",
+              "no": "oily skin"
+            },
+            "resolves_to_symptom": "papules and pustules"
+          },
+          "q_allergic_dermatitis_secondary": {
+            "question": "Is the presentation dominated by acute oily skin prone to scarring?",
+            "options": {
+              "yes": "oily skin",
+              "no": "papules and pustules"
+            },
+            "resolves_to_symptom": "oily skin"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "allergic_dermatitis_pitta_cold_clash",
+        "conflicting_symptoms": [
+          "papules and pustules",
+          "cold digestive collapse / excessive chills"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Acute Pitta inflammatory heat with papules and pustules reported simultaneously with systemic cold chills.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Allergic Dermatitis?",
+          "options": {
+            "Acute Papules And Pustules": {
+              "retain": "papules and pustules",
+              "purge": "cold digestive collapse / excessive chills"
+            },
+            "Opposing Cold Chills": {
+              "retain": "cold digestive collapse / excessive chills",
+              "purge": "papules and pustules"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "Herb": "Sandalwood, Licorice (Yashtimadhu), Ginger",
+    "disambiguations": {
+      "vague_psoriasis_like_conditions": {
+        "starting_question": "q_psoriasis_like_conditions_nature",
+        "questions": {
+          "q_psoriasis_like_conditions_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Psoriasis-like conditions?",
+            "options": {
+              "predominantly_white_depigmented_patches": "q_psoriasis_like_conditions_primary",
+              "predominantly_gradual_spread": "q_psoriasis_like_conditions_secondary"
+            }
+          },
+          "q_psoriasis_like_conditions_primary": {
+            "question": "Is your condition primarily presenting with white depigmented patches with occasional itching?",
+            "options": {
+              "yes": "white depigmented patches",
+              "no": "gradual spread"
+            },
+            "resolves_to_symptom": "white depigmented patches"
+          },
+          "q_psoriasis_like_conditions_secondary": {
+            "question": "Is the presentation dominated by gradual spread of lesions across joints?",
+            "options": {
+              "yes": "gradual spread",
+              "no": "white depigmented patches"
+            },
+            "resolves_to_symptom": "gradual spread"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "psoriasis_like_conditions_kapha_dry_clash",
+        "conflicting_symptoms": [
+          "white depigmented patches",
+          "acute dry unctuous depletion / severe burning heat"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Vata-Kapha skin scaling with white depigmented patches reported alongside acute dry burning heat.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Psoriasis-like conditions?",
+          "options": {
+            "Acute White Depigmented Patches": {
+              "retain": "white depigmented patches",
+              "purge": "acute dry unctuous depletion / severe burning heat"
+            },
+            "Opposing Burning Heat": {
+              "retain": "acute dry unctuous depletion / severe burning heat",
+              "purge": "white depigmented patches"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "disambiguations": {
+      "vague_ear_disorders_karna_roga": {
+        "starting_question": "q_ear_disorders_karna_roga_nature",
+        "questions": {
+          "q_ear_disorders_karna_roga_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Ear Disorders (Karna Roga)?",
+            "options": {
+              "predominantly_fever": "q_ear_disorders_karna_roga_primary",
+              "predominantly_fatigue": "q_ear_disorders_karna_roga_secondary"
+            }
+          },
+          "q_ear_disorders_karna_roga_primary": {
+            "question": "Is your condition primarily presenting with systemic fever accompanied by body aches?",
+            "options": {
+              "yes": "fever",
+              "no": "fatigue"
+            },
+            "resolves_to_symptom": "fever"
+          },
+          "q_ear_disorders_karna_roga_secondary": {
+            "question": "Is the presentation dominated by acute fatigue and deep ear canal irritation?",
+            "options": {
+              "yes": "fatigue",
+              "no": "fever"
+            },
+            "resolves_to_symptom": "fatigue"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "ear_disorders_karna_roga_pitta_cold_clash",
+        "conflicting_symptoms": [
+          "fever",
+          "cold digestive collapse / excessive chills"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Inflammatory fever reported simultaneously with cold digestive collapse.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Ear Disorders (Karna Roga)?",
+          "options": {
+            "Acute Fever": {
+              "retain": "fever",
+              "purge": "cold digestive collapse / excessive chills"
+            },
+            "Opposing Cold Digestive Collapse": {
+              "retain": "cold digestive collapse / excessive chills",
+              "purge": "fever"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "Herb": "Turmeric, Clove, Bhringraj",
+    "disambiguations": {
+      "vague_jaundice_kamala": {
+        "starting_question": "q_jaundice_kamala_nature",
+        "questions": {
+          "q_jaundice_kamala_nature": {
+            "question": "What is the primary manifestation of your discomfort in relation to Jaundice (Kamala)?",
+            "options": {
+              "predominantly_loss_of_appetite": "q_jaundice_kamala_primary",
+              "predominantly_bloating": "q_jaundice_kamala_secondary"
+            }
+          },
+          "q_jaundice_kamala_primary": {
+            "question": "Is your condition primarily presenting with severe loss of appetite accompanied by altered bowel habits?",
+            "options": {
+              "yes": "loss of appetite",
+              "no": "bloating"
+            },
+            "resolves_to_symptom": "loss of appetite"
+          },
+          "q_jaundice_kamala_secondary": {
+            "question": "Is the presentation dominated by acute bloating with abdominal pain?",
+            "options": {
+              "yes": "bloating",
+              "no": "loss of appetite"
+            },
+            "resolves_to_symptom": "bloating"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "id": "jaundice_kamala_pitta_cold_clash",
+        "conflicting_symptoms": [
+          "loss of appetite",
+          "cold digestive collapse / excessive chills"
+        ],
+        "explanation": "Detected mutually contradictory physiological states: Hepatic Pitta congestion with loss of appetite reported simultaneously with cold digestive collapse.",
+        "tiebreaker": {
+          "question": "Which symptom represents the immediate acute distress that must be stabilized first for Jaundice (Kamala)?",
+          "options": {
+            "Acute Loss Of Appetite": {
+              "retain": "loss of appetite",
+              "purge": "cold digestive collapse / excessive chills"
+            },
+            "Opposing Cold Digestive Collapse": {
+              "retain": "cold digestive collapse / excessive chills",
+              "purge": "loss of appetite"
+            }
+          }
+        }
+      }
+    ]
+  }
+]

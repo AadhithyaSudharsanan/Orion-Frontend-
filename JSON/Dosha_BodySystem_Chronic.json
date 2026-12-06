@@ -1,0 +1,602 @@
+[
+  {
+    "Herb": "Shatavari, Triphala, Ashwagandha",
+    "Dosha Type": "Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "Nervous",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Turmeric, Kutki",
+    "Dosha Type": "Vata-Kapha",
+    "Body System": "Nervous",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Ginger, Khadira",
+    "Dosha Type": "Vata",
+    "Body System": "Respiratory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu), Ginger",
+    "Dosha Type": "Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Arjuna, Manjistha, Licorice (Yashtimadhu)",
+    "Dosha Type": "Vata",
+    "Body System": "Nervous",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Sandalwood",
+    "Dosha Type": "Pitta",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Sandalwood, Licorice (Yashtimadhu), Ginger",
+    "Dosha Type": "Vata-Kapha",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Dosha Type": "Vata",
+    "Body System": "Sense Organs",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Turmeric, Clove, Bhringraj",
+    "Dosha Type": "Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Guduchi, Cinnamon, Pippali",
+    "Dosha Type": "Kapha",
+    "Body System": "Respiratory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Guduchi",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "General / Multisystem",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Coriander",
+    "Dosha Type": "Pitta-Kapha",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Shatavari",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Bhringraj, Guduchi",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "Nervous",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Triphala",
+    "Dosha Type": "Pitta",
+    "Body System": "Reproductive",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Haridra, Gokshura, Bibhitaki",
+    "Dosha Type": "Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Bibhitaki, Manjistha",
+    "Dosha Type": "Pitta",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Dosha Type": "Tridoshic",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Clove",
+    "Dosha Type": "Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Sandalwood, Manjistha",
+    "Dosha Type": "Vata",
+    "Body System": "Sense Organs",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Manjistha, Triphala",
+    "Dosha Type": "Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Dosha Type": "Kapha",
+    "Body System": "Metabolic",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Haridra",
+    "Dosha Type": "Vata",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Ginger, Mustā",
+    "Dosha Type": "Vata",
+    "Body System": "Respiratory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Guduchi, Aloe vera",
+    "Dosha Type": "Vata",
+    "Body System": "Sense Organs",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Clove",
+    "Dosha Type": "Kapha-Vata",
+    "Body System": "Respiratory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Bibhitaki, Kutki",
+    "Dosha Type": "Pitta-Kapha",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Coriander, Ginger, Cardamom",
+    "Dosha Type": "Vata",
+    "Body System": "Reproductive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Guduchi, Ginger",
+    "Dosha Type": "Kapha-Vata",
+    "Body System": "Respiratory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Dosha Type": "Pitta",
+    "Body System": "Circulatory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Arjuna, Guduchi, Brahmi",
+    "Dosha Type": "Tridoshic",
+    "Body System": "Immune",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Manjistha",
+    "Dosha Type": "Pitta-Vata",
+    "Body System": "Urinary",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Bhringraj, Ashwagandha",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "Nervous",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Coriander, Bakuchi, Bibhitaki",
+    "Dosha Type": "Vata-Kapha",
+    "Body System": "Respiratory",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Haritaki, Guduchi",
+    "Dosha Type": "Pitta",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Turmeric, Sandalwood, Ginger",
+    "Dosha Type": "Kapha-Pitta",
+    "Body System": "Metabolic",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Cardamom, Clove, Cinnamon",
+    "Dosha Type": "Pitta-Kapha",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Khadira, Ginger, Gokshura",
+    "Dosha Type": "Tridoshic",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Shatavari",
+    "Dosha Type": "Vata",
+    "Body System": "Nervous",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Khadira",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "Dosha Type": "Pitta-Kapha",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Cinnamon, Gokshura",
+    "Dosha Type": "Tridoshic",
+    "Body System": "Nervous",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Guduchi, Haritaki, Neem",
+    "Dosha Type": "Vata",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Dosha Type": "Kapha-Pitta",
+    "Body System": "Respiratory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Bhringraj, Arjuna",
+    "Dosha Type": "Vata",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Pippali, Turmeric, Gokshura",
+    "Dosha Type": "Pitta-Kapha",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Ginger",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Pippali, Cinnamon, Haridra",
+    "Dosha Type": "Pitta",
+    "Body System": "Circulatory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "Reproductive",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Haritaki, Cardamom, Licorice (Yashtimadhu)",
+    "Dosha Type": "Vata",
+    "Body System": "Nervous",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Bhringraj",
+    "Dosha Type": "Tridoshic",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Neem, Sandalwood",
+    "Dosha Type": "Pitta",
+    "Body System": "Sense Organs",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Manjistha, Pippali, Arjuna",
+    "Dosha Type": "Vata",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Bhringraj",
+    "Dosha Type": "Pitta",
+    "Body System": "Circulatory",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Haritaki, Bakuchi",
+    "Dosha Type": "Vata",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Bibhitaki, Arjuna, Haritaki",
+    "Dosha Type": "Pitta",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Haritaki, Haridra, Neem",
+    "Dosha Type": "Pitta-Kapha",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Bibhitaki, Haritaki, Ginger",
+    "Dosha Type": "Pitta-Vata",
+    "Body System": "Immune",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Cinnamon",
+    "Dosha Type": "Pitta",
+    "Body System": "Sense Organs",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Cardamom",
+    "Dosha Type": "Vata-Kapha",
+    "Body System": "Reproductive",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Arjuna",
+    "Dosha Type": "Kapha-Pitta",
+    "Body System": "Metabolic",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Ashwagandha, Khadira",
+    "Dosha Type": "Kapha-Pitta",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Coriander, Sandalwood",
+    "Dosha Type": "Pitta",
+    "Body System": "Sense Organs",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Manjistha",
+    "Dosha Type": "Vata",
+    "Body System": "Reproductive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Manjistha",
+    "Dosha Type": "Kapha",
+    "Body System": "Respiratory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Neem, Coriander",
+    "Dosha Type": "Pitta",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Bhringraj, Neem",
+    "Dosha Type": "Tridoshic",
+    "Body System": "Immune",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Triphala, Cinnamon",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "Nervous",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Turmeric, Coriander",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "Nervous",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Haritaki",
+    "Dosha Type": "Pitta-Kapha",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Dosha Type": "Kapha-Vata",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Gokshura, Cardamom, Triphala",
+    "Dosha Type": "Kapha",
+    "Body System": "Lymphatic",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Manjistha, Turmeric, Licorice (Yashtimadhu)",
+    "Dosha Type": "Kapha-Pitta",
+    "Body System": "Metabolic",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Shatavari",
+    "Dosha Type": "Kapha-Vata",
+    "Body System": "Endocrine",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Shatavari",
+    "Dosha Type": "Kapha-Vata",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Neem, Aloe vera",
+    "Dosha Type": "Vata-Kapha",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Coriander, Khadira, Cinnamon",
+    "Dosha Type": "Kapha-Vata",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Guduchi, Bibhitaki, Shatavari",
+    "Dosha Type": "Kapha-Vata",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Coriander, Shatavari",
+    "Dosha Type": "Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Triphala, Ashwagandha, Guduchi",
+    "Dosha Type": "Vata-Kapha",
+    "Body System": "Reproductive",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Bakuchi, Amalaki (Amla), Turmeric",
+    "Dosha Type": "Kapha-Pitta",
+    "Body System": "Respiratory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Arjuna, Khadira, Cinnamon",
+    "Dosha Type": "Kapha-Pitta",
+    "Body System": "Metabolic",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Neem, Mustā, Guduchi",
+    "Dosha Type": "Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Arjuna, Coriander, Guduchi",
+    "Dosha Type": "Pitta-Vata",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Turmeric, Pippali, Arjuna",
+    "Dosha Type": "Vata",
+    "Body System": "Reproductive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Cardamom, Bhringraj",
+    "Dosha Type": "Vata",
+    "Body System": "Digestive",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Arjuna, Mustā",
+    "Dosha Type": "Vata-Pitta",
+    "Body System": "General / Multisystem",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Cardamom, Haridra, Manjistha",
+    "Dosha Type": "Vata-Kapha",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Coriander, Shatavari, Mustā",
+    "Dosha Type": "Pitta",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Guduchi, Mustā, Triphala",
+    "Dosha Type": "Vata-Kapha",
+    "Body System": "Respiratory",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Clove, Gokshura, Arjuna",
+    "Dosha Type": "Pitta",
+    "Body System": "Integumentary (Skin)",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Brahmi, Khadira",
+    "Dosha Type": "Vata",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu)",
+    "Dosha Type": "Vata",
+    "Body System": "Musculoskeletal",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Gokshura, Ashwagandha",
+    "Dosha Type": "Vata",
+    "Body System": "Nervous",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Khadira",
+    "Dosha Type": "Pitta",
+    "Body System": "Sense Organs",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Kutki, Ashwagandha, Ginger",
+    "Dosha Type": "Pitta",
+    "Body System": "Sense Organs",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Bakuchi, Mustā, Kutki",
+    "Dosha Type": "Pitta-Vata",
+    "Body System": "Urinary",
+    "Chronic Type": "Acute"
+  },
+  {
+    "Herb": "Sandalwood, Haritaki, Manjistha",
+    "Dosha Type": "Kapha-Pitta",
+    "Body System": "Metabolic",
+    "Chronic Type": "Chronic"
+  },
+  {
+    "Herb": "Pippali, Mustā",
+    "Dosha Type": "Pitta",
+    "Body System": "Digestive",
+    "Chronic Type": "Chronic"
+  }
+]

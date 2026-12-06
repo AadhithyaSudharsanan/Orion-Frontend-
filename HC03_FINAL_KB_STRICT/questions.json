@@ -1,0 +1,92 @@
+{
+  "disambiguations": {
+    "vague_digestive_pain": {
+      "starting_question": "q_digestive_nature",
+      "questions": {
+        "q_digestive_nature": {
+          "question": "What is the primary nature of your digestive discomfort?",
+          "options": {
+            "burning_reflux": "q_burning_details",
+            "heaviness_bloating": "q_bloat_details",
+            "loose_stools": "q_stool_details"
+          }
+        },
+        "q_burning_details": {
+          "question": "Does the burning occur immediately after meals with a sour taste in the mouth?",
+          "options": {
+            "yes": "burning acidity",
+            "no": "indigestion"
+          },
+          "resolves_to_symptom": "burning acidity"
+        },
+        "q_bloat_details": {
+          "question": "Is the bloating accompanied by hard, infrequent bowel movements?",
+          "options": {
+            "yes": "constipation",
+            "no": "bloating"
+          },
+          "resolves_to_symptom": "constipation"
+        },
+        "q_stool_details": {
+          "question": "Are the evacuations watery and accompanied by lower abdominal cold cramps?",
+          "options": {
+            "yes": "cold watery diarrhea",
+            "no": "indigestion"
+          },
+          "resolves_to_symptom": "cold watery diarrhea"
+        }
+      }
+    },
+    "vague_cough": {
+      "starting_question": "q_cough_type",
+      "questions": {
+        "q_cough_type": {
+          "question": "Is your cough dry or producing mucus?",
+          "options": {
+            "dry": "q_dry_features",
+            "mucus": "q_wet_features"
+          }
+        },
+        "q_dry_features": {
+          "question": "Is there severe throat scratchiness or vocal hoarseness?",
+          "options": {
+            "yes": "throat irritation",
+            "no": "cough"
+          },
+          "resolves_to_symptom": "throat irritation"
+        },
+        "q_wet_features": {
+          "question": "Is the phlegm accompanied by chest wheezing and difficulty breathing?",
+          "options": {
+            "yes": "wheezing",
+            "no": "cough"
+          },
+          "resolves_to_symptom": "wheezing"
+        }
+      }
+    }
+  },
+  "contradictions": [
+    {
+      "id": "pitta_vata_gi_clash",
+      "conflicting_symptoms": [
+        "burning acidity",
+        "cold watery diarrhea"
+      ],
+      "explanation": "Detected mutually contradictory physiological states: Acute Pitta heat (hyperacidity/burning) reported simultaneously with cold digestive collapse (Vata/Kapha diarrhea). Heating formulations aggravate acidity, while cold bitter tonics aggravate cold loose stools.",
+      "tiebreaker": {
+        "question": "Which symptom represents your immediate, acute distress that must be stabilized first?",
+        "options": {
+          "Upper GI Acid Burning": {
+            "retain": "burning acidity",
+            "purge": "cold watery diarrhea"
+          },
+          "Lower Abdominal Cold Cramps & Diarrhea": {
+            "retain": "cold watery diarrhea",
+            "purge": "burning acidity"
+          }
+        }
+      }
+    }
+  ]
+}

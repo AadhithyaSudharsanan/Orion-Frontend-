@@ -1,0 +1,69 @@
+{
+  "categories": [
+    {
+      "id": "neurological",
+      "name": "Neurological & Cognitive",
+      "symptoms": [
+        "chronic stress",
+        "insomnia",
+        "cognitive fatigue"
+      ]
+    },
+    {
+      "id": "digestive",
+      "name": "Digestive & Gastrointestinal",
+      "symptoms": [
+        "burning acidity",
+        "constipation",
+        "bloating",
+        "cold watery diarrhea",
+        "indigestion"
+      ]
+    },
+    {
+      "id": "respiratory",
+      "name": "Respiratory & Pulmonary",
+      "symptoms": [
+        "cough",
+        "wheezing",
+        "throat irritation"
+      ]
+    },
+    {
+      "id": "musculoskeletal",
+      "name": "Musculoskeletal & Joints",
+      "symptoms": [
+        "joint pain",
+        "joint stiffness"
+      ]
+    },
+    {
+      "id": "dermatological",
+      "name": "Dermatological & Skin",
+      "symptoms": [
+        "skin rash"
+      ]
+    },
+    {
+      "id": "immunological",
+      "name": "Immunological & Vitality",
+      "symptoms": [
+        "general debility"
+      ]
+    },
+    {
+      "id": "metabolic",
+      "name": "Endocrine & Metabolic",
+      "symptoms": [
+        "hyperglycemia"
+      ]
+    },
+    {
+      "id": "cardiovascular",
+      "name": "Cardiovascular & Fluid Dynamics",
+      "symptoms": [
+        "fluid retention"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+[
+  {
+    "Herb": "Shatavari, Triphala, Ashwagandha",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.87,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.74,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Turmeric, Kutki",
+    "Seasonal Suitability": "Autumn (Vata-prone)",
+    "Confidence": 0.8,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Ginger, Khadira",
+    "Seasonal Suitability": "Spring (Kapha-prone)",
+    "Confidence": 0.76,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu), Ginger",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.91,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Arjuna, Manjistha, Licorice (Yashtimadhu)",
+    "Seasonal Suitability": "Spring (Kapha-prone)",
+    "Confidence": 0.89,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Sandalwood",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.84,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Sandalwood, Licorice (Yashtimadhu), Ginger",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Seasonal Suitability": "Monsoon (Vata-aggravating)",
+    "Confidence": 0.72,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Turmeric, Clove, Bhringraj",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.82,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Guduchi, Cinnamon, Pippali",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.89,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Guduchi",
+    "Seasonal Suitability": "Autumn (Vata-prone)",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Coriander",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.76,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Shatavari",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bhringraj, Guduchi",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.9,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Triphala",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.76,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Haridra, Gokshura, Bibhitaki",
+    "Seasonal Suitability": "Autumn (Vata-prone)",
+    "Confidence": 0.78,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bibhitaki, Manjistha",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.75,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.82,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Clove",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.89,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Sandalwood, Manjistha",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Manjistha, Triphala",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.84,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.9,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Haridra",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.89,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Ginger, Mustā",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Guduchi, Aloe vera",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.76,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Clove",
+    "Seasonal Suitability": "Spring (Kapha-prone)",
+    "Confidence": 0.78,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bibhitaki, Kutki",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.87,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Coriander, Ginger, Cardamom",
+    "Seasonal Suitability": "Monsoon (Vata-aggravating)",
+    "Confidence": 0.73,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Guduchi, Ginger",
+    "Seasonal Suitability": "Autumn (Vata-prone)",
+    "Confidence": 0.81,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.82,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Arjuna, Guduchi, Brahmi",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Manjistha",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.9,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bhringraj, Ashwagandha",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.78,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Coriander, Bakuchi, Bibhitaki",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.73,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Haritaki, Guduchi",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.82,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Turmeric, Sandalwood, Ginger",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Cardamom, Clove, Cinnamon",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.81,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Khadira, Ginger, Gokshura",
+    "Seasonal Suitability": "Spring (Kapha-prone)",
+    "Confidence": 0.84,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Shatavari",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.74,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Khadira",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.83,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Haritaki, Licorice (Yashtimadhu)",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.87,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Cinnamon, Gokshura",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.73,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Guduchi, Haritaki, Neem",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.85,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.87,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bhringraj, Arjuna",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.86,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Pippali, Turmeric, Gokshura",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.87,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Ginger",
+    "Seasonal Suitability": "Autumn (Vata-prone)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Pippali, Cinnamon, Haridra",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.8,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bakuchi",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.85,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Haritaki, Cardamom, Licorice (Yashtimadhu)",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.8,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bhringraj",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Neem, Sandalwood",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Manjistha, Pippali, Arjuna",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.78,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bhringraj",
+    "Seasonal Suitability": "Autumn (Vata-prone)",
+    "Confidence": 0.84,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Haritaki, Bakuchi",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.86,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bibhitaki, Arjuna, Haritaki",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Haritaki, Haridra, Neem",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.76,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bibhitaki, Haritaki, Ginger",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.82,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Cinnamon",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.87,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Cardamom",
+    "Seasonal Suitability": "Monsoon (Vata-aggravating)",
+    "Confidence": 0.8,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Arjuna",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Ashwagandha, Khadira",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.86,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Coriander, Sandalwood",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.86,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Manjistha",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.84,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Manjistha",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.83,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Neem, Coriander",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.83,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bhringraj, Neem",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Triphala, Cinnamon",
+    "Seasonal Suitability": "Autumn (Vata-prone)",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Turmeric, Coriander",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Haritaki",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.78,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Amalaki (Amla)",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.81,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Gokshura, Cardamom, Triphala",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Manjistha, Turmeric, Licorice (Yashtimadhu)",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.82,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Shatavari",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.74,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Shatavari",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.89,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Neem, Aloe vera",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.87,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Coriander, Khadira, Cinnamon",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Guduchi, Bibhitaki, Shatavari",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.82,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Coriander, Shatavari",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Triphala, Ashwagandha, Guduchi",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bakuchi, Amalaki (Amla), Turmeric",
+    "Seasonal Suitability": "Spring (Kapha-prone)",
+    "Confidence": 0.8,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Arjuna, Khadira, Cinnamon",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.89,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Neem, Mustā, Guduchi",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.85,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Arjuna, Coriander, Guduchi",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.89,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Turmeric, Pippali, Arjuna",
+    "Seasonal Suitability": "Autumn (Vata-prone)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Cardamom, Bhringraj",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.73,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Arjuna, Mustā",
+    "Seasonal Suitability": "Autumn (Vata-prone)",
+    "Confidence": 0.78,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Cardamom, Haridra, Manjistha",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.8,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Coriander, Shatavari, Mustā",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.78,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Guduchi, Mustā, Triphala",
+    "Seasonal Suitability": "Winter (Kapha/Vata)",
+    "Confidence": 0.87,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Clove, Gokshura, Arjuna",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.83,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Brahmi, Khadira",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.85,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Licorice (Yashtimadhu)",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.81,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Gokshura, Ashwagandha",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.87,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Khadira",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.89,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Kutki, Ashwagandha, Ginger",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.77,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Bakuchi, Mustā, Kutki",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.76,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Sandalwood, Haritaki, Manjistha",
+    "Seasonal Suitability": "Summer (Pitta-prone)",
+    "Confidence": 0.84,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  },
+  {
+    "Herb": "Pippali, Mustā",
+    "Seasonal Suitability": "All seasons",
+    "Confidence": 0.88,
+    "Classical Texts": "Charaka Samhita; Sushruta Samhita; Ashtanga Hridaya (classical Ayurvedic texts)",
+    "Modern Evidence": "Systematic reviews and PubMed-indexed studies on Ayurveda (selected reviews)"
+  }
+]

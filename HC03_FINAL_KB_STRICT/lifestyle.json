@@ -1,0 +1,76 @@
+{
+  "recommendations": [
+    {
+      "id": "life_001",
+      "category": "neurological",
+      "recommendation": "Warm whole cow's milk with ghee, soaked peeled almonds; nightly warm sesame oil foot massage (Pada Abhyanga) and fixed bedtime before 10 PM.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 5/90"
+      }
+    },
+    {
+      "id": "life_002",
+      "category": "digestive",
+      "recommendation": "Spiced buttermilk (Takra) churned with roasted cumin and dry ginger; a 100-pace post-meal stroll (Shatapadi) and avoidance of daytime sleeping.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 15/117"
+      }
+    },
+    {
+      "id": "life_003",
+      "category": "respiratory",
+      "recommendation": "Warm barley gruel seasoned with black pepper and dry ginger; daily morning steam inhalation with basil; protect chest from cold exposure.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 18/180"
+      }
+    },
+    {
+      "id": "life_004",
+      "category": "musculoskeletal",
+      "recommendation": "Warm vegetable broths seasoned with garlic and turmeric; gentle localized herbal fomentation (Swedana) and avoidance of direct cold drafts.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 28/95"
+      }
+    },
+    {
+      "id": "life_005",
+      "category": "dermatological",
+      "recommendation": "Bitter greens, green mung bean soup, and sweet pomegranate; avoid midday direct sun exposure and wear loose organic cotton clothing.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 7/82"
+      }
+    },
+    {
+      "id": "life_006",
+      "category": "immunological",
+      "recommendation": "Warm meals enriched with organic Amla, soaked raisins, and pure unheated honey; balanced physical exercise up to half of one's capacity.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 7/31"
+      }
+    },
+    {
+      "id": "life_007",
+      "category": "metabolic",
+      "recommendation": "Old barley (Yava), roasted chickpeas, bitter gourd, and warm water hydration; daily brisk walking of at least 30 minutes in natural sunlight.",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Chikitsasthana 6/50"
+      }
+    },
+    {
+      "id": "life_008",
+      "category": "cardiovascular",
+      "recommendation": "Low-sodium steamed vegetables, boiled rice gruel, and pomegranate; practice daily alternate-nostril breathing (Nadi Shodhana Pranayama).",
+      "source": {
+        "text": "Charaka Samhita",
+        "reference": "Sutrasthana 26/42"
+      }
+    }
+  ]
+}

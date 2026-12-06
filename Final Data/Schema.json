@@ -1,0 +1,355 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HC03 Ayurvedic Herb Matcher Knowledge Base (100-Herb Sequential Schema)",
+  "type": "object",
+  "description": "Sequential structural validation contract enforcing exact order and structure for the 100 HC03 knowledge-base records.",
+  "required": [
+    "herbs"
+  ],
+  "properties": {
+    "herbs": {
+      "type": "array",
+      "minItems": 100,
+      "maxItems": 100,
+      "prefixItems": [
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "name",
+            "scientific_name",
+            "categories",
+            "indications",
+            "contraindications",
+            "incompatible_combinations"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "const": "herb_001"
+            },
+            "name": {
+              "type": "string",
+              "const": "Shatavari, Triphala, Ashwagandha"
+            },
+            "scientific_name": {
+              "type": "string"
+            },
+            "categories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "indications": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "symptom",
+                  "features",
+                  "source"
+                ],
+                "properties": {
+                  "symptom": {
+                    "type": "string"
+                  },
+                  "features": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "source": {
+                    "type": "object",
+                    "required": [
+                      "text",
+                      "chapter",
+                      "reference"
+                    ],
+                    "properties": {
+                      "text": {
+                        "type": "string"
+                      },
+                      "chapter": {
+                        "type": "string"
+                      },
+                      "reference": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "contraindications": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "incompatible_combinations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "name",
+            "scientific_name",
+            "categories",
+            "indications",
+            "contraindications",
+            "incompatible_combinations"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "const": "herb_002"
+            },
+            "name": {
+              "type": "string",
+              "const": "Haritaki, Licorice (Yashtimadhu)"
+            },
+            "scientific_name": {
+              "type": "string"
+            },
+            "categories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "indications": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "symptom",
+                  "features",
+                  "source"
+                ],
+                "properties": {
+                  "symptom": {
+                    "type": "string"
+                  },
+                  "features": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "source": {
+                    "type": "object",
+                    "required": [
+                      "text",
+                      "chapter",
+                      "reference"
+                    ],
+                    "properties": {
+                      "text": {
+                        "type": "string"
+                      },
+                      "chapter": {
+                        "type": "string"
+                      },
+                      "reference": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "contraindications": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "incompatible_combinations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "name",
+            "scientific_name",
+            "categories",
+            "indications",
+            "contraindications",
+            "incompatible_combinations"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "const": "herb_003"
+            },
+            "name": {
+              "type": "string",
+              "const": "Turmeric, Kutki"
+            },
+            "scientific_name": {
+              "type": "string"
+            },
+            "categories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "indications": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "symptom",
+                  "features",
+                  "source"
+                ],
+                "properties": {
+                  "symptom": {
+                    "type": "string"
+                  },
+                  "features": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "source": {
+                    "type": "object",
+                    "required": [
+                      "text",
+                      "chapter",
+                      "reference"
+                    ],
+                    "properties": {
+                      "text": {
+                        "type": "string"
+                      },
+                      "chapter": {
+                        "type": "string"
+                      },
+                      "reference": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "contraindications": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "incompatible_combinations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "name",
+            "scientific_name",
+            "categories",
+            "indications",
+            "contraindications",
+            "incompatible_combinations"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "const": "herb_004"
+            },
+            "name": {
+              "type": "string",
+              "const": "Ginger, Khadira"
+            },
+            "scientific_name": {
+              "type": "string"
+            },
+            "categories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "indications": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "symptom",
+                  "features",
+                  "source"
+                ],
+                "properties": {
+                  "symptom": {
+                    "type": "string"
+                  },
+                  "features": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "source": {
+                    "type": "object",
+                    "required": [
+                      "text",
+                      "chapter",
+                      "reference"
+                    ],
+                    "properties": {
+                      "text": {
+                        "type": "string"
+                      },
+                      "chapter": {
+                        "type": "string"
+                      },
+                      "reference": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "contraindications": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "incompatible_combinations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ],
+      "items": false
+    }
+  }
+}

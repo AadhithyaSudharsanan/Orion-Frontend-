@@ -1,0 +1,991 @@
+[
+  {
+    "id": "herb_001",
+    "name": "Aśvagandhā",
+    "scientific_name": "Withania somnifera Dunal",
+    "categories": [
+      "neurological",
+      "immunological"
+    ],
+    "indications": [
+      {
+        "symptom": "chronic stress",
+        "features": [
+          "nervous exhaustion",
+          "anxiety",
+          "mental fatigue"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Balya Mahakashaya, Verse 16"
+        }
+      },
+      {
+        "symptom": "insomnia",
+        "features": [
+          "difficulty initiating sleep",
+          "vata agitation"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 1",
+          "reference": "Rasayana Adhyaya, Verse 2/1"
+        }
+      }
+    ],
+    "contraindications": [
+      "pregnancy",
+      "active hyperthyroidism",
+      "acute severe pitta inflammation with high fever"
+    ],
+    "incompatible_combinations": [
+      "heavy synthetic sedatives",
+      "excessive alcohol"
+    ]
+  },
+  {
+    "id": "herb_002",
+    "name": "Brāhmī",
+    "scientific_name": "Bacopa monnieri Linn.",
+    "categories": [
+      "neurological"
+    ],
+    "indications": [
+      {
+        "symptom": "cognitive fatigue",
+        "features": [
+          "poor memory retention",
+          "mental burnout"
+        ],
+        "source": {
+          "text": "Sushruta Samhita",
+          "chapter": "Chikitsasthana 28",
+          "reference": "Medhayushkamiya Adhyaya, Verse 8"
+        }
+      },
+      {
+        "symptom": "chronic stress",
+        "features": [
+          "restlessness",
+          "pitta-type mental irritability"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 1",
+          "reference": "Medhya Rasayana, Verse 3/30"
+        }
+      }
+    ],
+    "contraindications": [
+      "severe bradycardia",
+      "acute congestive asthma"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_003",
+    "name": "Śaṅkhapuṣpī",
+    "scientific_name": "Convolvulus pluricaulis Choisy",
+    "categories": [
+      "neurological"
+    ],
+    "indications": [
+      {
+        "symptom": "chronic stress",
+        "features": [
+          "mental agitation",
+          "restlessness",
+          "sleep latency"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 1",
+          "reference": "Medhya Rasayana, Verse 3/31"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute hypotension"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_004",
+    "name": "Jaṭāmāṁsī",
+    "scientific_name": "Nardostachys jatamansi DC",
+    "categories": [
+      "neurological"
+    ],
+    "indications": [
+      {
+        "symptom": "insomnia",
+        "features": [
+          "hysterical restlessness",
+          "night awakening"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Sangyasthapana Mahakashaya, Verse 14"
+        }
+      }
+    ],
+    "contraindications": [
+      "extreme lethargy",
+      "excessive kapha somnolence"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_005",
+    "name": "Tagara",
+    "scientific_name": "Valeriana wallichii DC.",
+    "categories": [
+      "neurological"
+    ],
+    "indications": [
+      {
+        "symptom": "insomnia",
+        "features": [
+          "nervous restlessness",
+          "muscle tremors"
+        ],
+        "source": {
+          "text": "Sushruta Samhita",
+          "chapter": "Sutrasthana 38",
+          "reference": "Eladi Gana, Verse 24"
+        }
+      }
+    ],
+    "contraindications": [
+      "chronic depression with severe psychomotor retardation"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_006",
+    "name": "Amalakī",
+    "scientific_name": "Emblica officinalis Gaertn.",
+    "categories": [
+      "digestive",
+      "immunological"
+    ],
+    "indications": [
+      {
+        "symptom": "burning acidity",
+        "features": [
+          "sour eructations",
+          "chest burning",
+          "pitta aggravation"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 1",
+          "reference": "Abhayamalakiya Rasayana, Verse 1/1"
+        }
+      },
+      {
+        "symptom": "general debility",
+        "features": [
+          "low vitality",
+          "depleted ojas"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Vayasthapana Mahakashaya, Verse 16"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute productive cough with cold chills",
+      "hypothermia"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_007",
+    "name": "Harītakī",
+    "scientific_name": "Terminalia chebula Retz.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "constipation",
+        "features": [
+          "dry hard stools",
+          "sluggish bowel",
+          "bloating"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 1",
+          "reference": "Rasayana Adhyaya, Verse 1/5"
+        }
+      },
+      {
+        "symptom": "bloating",
+        "features": [
+          "abdominal distension",
+          "post-meal heaviness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Anulomana Gana, Verse 11"
+        }
+      }
+    ],
+    "contraindications": [
+      "pregnancy",
+      "severe dehydration",
+      "acute exhaustion from extreme fasting"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_008",
+    "name": "Bibhītaka",
+    "scientific_name": "Terminalia bellirica Roxb.",
+    "categories": [
+      "respiratory",
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "cough",
+        "features": [
+          "hoarseness",
+          "phlegm accumulation in throat"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Kasahara Mahakashaya, Verse 12"
+        }
+      }
+    ],
+    "contraindications": [
+      "severe dry vata emaciation"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_009",
+    "name": "Kuṭaja",
+    "scientific_name": "Holarrhena antidysenterica (Roth) A. DC.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "cold watery diarrhea",
+        "features": [
+          "frequent watery evacuation",
+          "griping abdominal spasms"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Pureeshasangrahaniya Gana, Verse 15"
+        }
+      }
+    ],
+    "contraindications": [
+      "chronic constipation",
+      "dry fecal impaction"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_010",
+    "name": "Bilva",
+    "scientific_name": "Aegle marmelos Corr.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "indigestion",
+        "features": [
+          "chronic malabsorption",
+          "mucus in stools",
+          "grahani"
+        ],
+        "source": {
+          "text": "Sushruta Samhita",
+          "chapter": "Sutrasthana 38",
+          "reference": "Varunadi Gana, Verse 6"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute dry constipation with hard scybala"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_011",
+    "name": "Śuṇṭhī",
+    "scientific_name": "Zingiber officinale Roxb.",
+    "categories": [
+      "digestive",
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "indigestion",
+        "features": [
+          "low appetite",
+          "mandagni",
+          "nausea",
+          "cold sensation in abdomen"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Deepaniya Mahakashaya, Verse 11"
+        }
+      },
+      {
+        "symptom": "cough",
+        "features": [
+          "cold chest congestion",
+          "thick white phlegm"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 18",
+          "reference": "Kasa Chikitsa, Verse 63"
+        }
+      }
+    ],
+    "contraindications": [
+      "active bleeding disorders",
+      "severe burning acidity with hematemesis",
+      "high pitta heat"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_012",
+    "name": "Citraka",
+    "scientific_name": "Plumbago zeylanica Linn.",
+    "categories": [
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "indigestion",
+        "features": [
+          "severe agnimandya",
+          "metabolic sluggishness",
+          "bloating"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Deepaniya Mahakashaya, Verse 11"
+        }
+      }
+    ],
+    "contraindications": [
+      "pregnancy",
+      "severe peptic ulceration",
+      "burning acidity"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_013",
+    "name": "Vāsā",
+    "scientific_name": "Adhatoda vasica Nees",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "cough",
+        "features": [
+          "productive wet cough",
+          "blood-streaked sputum",
+          "bronchial constriction"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Kasahara Mahakashaya, Verse 12"
+        }
+      },
+      {
+        "symptom": "wheezing",
+        "features": [
+          "bronchospasm",
+          "chest tightness",
+          "kapha-pitta asthma"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 17",
+          "reference": "Hikka-Shwasa Chikitsa, Verse 94"
+        }
+      }
+    ],
+    "contraindications": [
+      "dry spasmodic cough with severe emaciation",
+      "pregnancy"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_014",
+    "name": "Kaṇṭakārī",
+    "scientific_name": "Solanum surattense Burm.f.",
+    "categories": [
+      "respiratory"
+    ],
+    "indications": [
+      {
+        "symptom": "wheezing",
+        "features": [
+          "chronic airway constriction",
+          "inability to expectorate mucus"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Kasahara Mahakashaya, Verse 13"
+        }
+      },
+      {
+        "symptom": "cough",
+        "features": [
+          "paroxysmal cough",
+          "chest congestion"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 18",
+          "reference": "Kasa Chikitsa, Verse 65"
+        }
+      }
+    ],
+    "contraindications": [
+      "severe urinary tract burning",
+      "dehydration"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_015",
+    "name": "Yaṣṭī",
+    "scientific_name": "Glycyrrhiza glabra Linn.",
+    "categories": [
+      "respiratory",
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "throat irritation",
+        "features": [
+          "dry hacking cough",
+          "sore throat",
+          "vocal hoarseness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Kanthya Mahakashaya, Verse 10"
+        }
+      },
+      {
+        "symptom": "burning acidity",
+        "features": [
+          "gastric mucosal erosion",
+          "epigastric burn"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Snehopaga Mahakashaya, Verse 16"
+        }
+      }
+    ],
+    "contraindications": [
+      "chronic hypertension",
+      "congestive heart failure with edema",
+      "hypokalemia"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_016",
+    "name": "Pippalī",
+    "scientific_name": "Piper longum Linn.",
+    "categories": [
+      "respiratory",
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "cough",
+        "features": [
+          "chronic recurrent kapha cough",
+          "cold airway accumulation"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Deepaniya Mahakashaya, Verse 11"
+        }
+      },
+      {
+        "symptom": "wheezing",
+        "features": [
+          "bronchial congestion",
+          "sluggish prana"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 1",
+          "reference": "Rasayana Adhyaya, Verse 3/32"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute inflammatory gastritis",
+      "pitta flare with bleeding"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_017",
+    "name": "Lavanga",
+    "scientific_name": "Syzygium aromaticum (Linn.) Merr M. Perry.",
+    "categories": [
+      "respiratory",
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "throat irritation",
+        "features": [
+          "spasmodic throat tickle",
+          "pharyngeal pain",
+          "halitosis"
+        ],
+        "source": {
+          "text": "Sushruta Samhita",
+          "chapter": "Sutrasthana 46",
+          "reference": "Annapanavidhi Adhyaya, Verse 202"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute active peptic ulcer"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_018",
+    "name": "Guggulu",
+    "scientific_name": "Commiphora wightii (Arn.) Bhand.",
+    "categories": [
+      "musculoskeletal",
+      "metabolic"
+    ],
+    "indications": [
+      {
+        "symptom": "joint pain",
+        "features": [
+          "joint stiffness",
+          "swelling",
+          "reduced mobility",
+          "sandhigatavata"
+        ],
+        "source": {
+          "text": "Sushruta Samhita",
+          "chapter": "Chikitsasthana 5",
+          "reference": "Vatavyadhi Chikitsa, Verse 38"
+        }
+      }
+    ],
+    "contraindications": [
+      "severe hepatic impairment",
+      "acute skin ulceration",
+      "pregnancy"
+    ],
+    "incompatible_combinations": [
+      "sour unfermented wines",
+      "excessive citrus intake"
+    ]
+  },
+  {
+    "id": "herb_019",
+    "name": "Śallakī",
+    "scientific_name": "Boswellia serrata Roxb.",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "joint pain",
+        "features": [
+          "rheumatoid inflammation",
+          "amavata",
+          "joint warmth and tenderness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 28",
+          "reference": "Vatavyadhi Chikitsa, Verse 80"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute gastric erosion"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_020",
+    "name": "Eraṇḍa",
+    "scientific_name": "Ricinus communis Linn.",
+    "categories": [
+      "musculoskeletal",
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "joint stiffness",
+        "features": [
+          "severe low back pain",
+          "sciatica",
+          "vata obstruction in channels"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 25",
+          "reference": "Vrishya-Vatahara Agrasamgraha, Verse 40"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute diarrhea",
+      "pregnancy",
+      "intestinal obstruction"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_021",
+    "name": "Nirguṇḍī",
+    "scientific_name": "Vitex negundo Linn.",
+    "categories": [
+      "musculoskeletal"
+    ],
+    "indications": [
+      {
+        "symptom": "joint pain",
+        "features": [
+          "muscle spasms",
+          "localized inflammation",
+          "neuralgia"
+        ],
+        "source": {
+          "text": "Sushruta Samhita",
+          "chapter": "Sutrasthana 38",
+          "reference": "Surasadi Gana, Verse 18"
+        }
+      }
+    ],
+    "contraindications": [
+      "active internal bleeding"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_022",
+    "name": "Haridrā",
+    "scientific_name": "Curcuma longa Linn.",
+    "categories": [
+      "dermatological",
+      "metabolic"
+    ],
+    "indications": [
+      {
+        "symptom": "skin rash",
+        "features": [
+          "allergic pruritus",
+          "urticaria",
+          "inflammatory acne"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Kusthaghna Mahakashaya, Verse 15"
+        }
+      },
+      {
+        "symptom": "hyperglycemia",
+        "features": [
+          "turbid frequent urination",
+          "prameha"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 6",
+          "reference": "Prameha Chikitsa, Verse 25"
+        }
+      }
+    ],
+    "contraindications": [
+      "obstructive biliary tract jaundice",
+      "active gallstones"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_023",
+    "name": "Khadira",
+    "scientific_name": "Acacia catechu (Linn.f.) Willd.",
+    "categories": [
+      "dermatological"
+    ],
+    "indications": [
+      {
+        "symptom": "skin rash",
+        "features": [
+          "chronic eczema",
+          "psoriatic scaling",
+          "persistent itching"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 25",
+          "reference": "Kusthaghna Agrasamgraha, Verse 40"
+        }
+      }
+    ],
+    "contraindications": [
+      "severe dry vata emaciation"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_024",
+    "name": "Bākucī",
+    "scientific_name": "Psoralea corylifolia Linn.",
+    "categories": [
+      "dermatological"
+    ],
+    "indications": [
+      {
+        "symptom": "skin rash",
+        "features": [
+          "depigmentation patches",
+          "hypopigmented lesions",
+          "shvitra"
+        ],
+        "source": {
+          "text": "Sushruta Samhita",
+          "chapter": "Chikitsasthana 9",
+          "reference": "Kustha Chikitsa, Verse 12"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute photosensitivity",
+      "hepatic cirrhosis",
+      "pregnancy"
+    ],
+    "incompatible_combinations": [
+      "curd taken during direct sun exposure"
+    ]
+  },
+  {
+    "id": "herb_025",
+    "name": "Nimba",
+    "scientific_name": "Azadirachta indica A. Juss.",
+    "categories": [
+      "dermatological",
+      "immunological"
+    ],
+    "indications": [
+      {
+        "symptom": "skin rash",
+        "features": [
+          "pustular acne",
+          "boils",
+          "suppurative dermatosis",
+          "pitta-rakta heat"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Kandughna Mahakashaya, Verse 15"
+        }
+      }
+    ],
+    "contraindications": [
+      "severe emaciation",
+      "oligospermia",
+      "extreme exhaustion"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_026",
+    "name": "Guḍūcī",
+    "scientific_name": "Tinospora cordifolia (Willd.) Miers.",
+    "categories": [
+      "immunological",
+      "metabolic"
+    ],
+    "indications": [
+      {
+        "symptom": "general debility",
+        "features": [
+          "chronic recurrent low-grade fever",
+          "depleted resistance",
+          "autoimmune fatigue"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 1",
+          "reference": "Medhya Rasayana, Verse 1/3"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute unexplained autoimmune flare during early pregnancy"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_027",
+    "name": "Śatāvarī",
+    "scientific_name": "Asparagus racemosus Willd.",
+    "categories": [
+      "immunological",
+      "digestive"
+    ],
+    "indications": [
+      {
+        "symptom": "general debility",
+        "features": [
+          "tissue depletion",
+          "dhatukshaya",
+          "reproductive vitality loss"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 1",
+          "reference": "Rasayana Adhyaya, Verse 1/4"
+        }
+      },
+      {
+        "symptom": "burning acidity",
+        "features": [
+          "mucosal dryness",
+          "epigastric burning sensation"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Vayasthapana Mahakashaya, Verse 16"
+        }
+      }
+    ],
+    "contraindications": [
+      "severe kapha fluid congestion",
+      "pulmonary edema"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_028",
+    "name": "Asana",
+    "scientific_name": "Pterocarpus marsupium Roxb.",
+    "categories": [
+      "metabolic"
+    ],
+    "indications": [
+      {
+        "symptom": "hyperglycemia",
+        "features": [
+          "polyuria",
+          "excessive thirst",
+          "prameha sluggishness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Chikitsasthana 6",
+          "reference": "Prameha Chikitsa, Verse 24"
+        }
+      }
+    ],
+    "contraindications": [
+      "hypoglycemia",
+      "severe wasting vata diabetes"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_029",
+    "name": "Meṣaśṛṅgī",
+    "scientific_name": "Gymnema sylvestre R. Br.",
+    "categories": [
+      "metabolic"
+    ],
+    "indications": [
+      {
+        "symptom": "hyperglycemia",
+        "features": [
+          "sweet cravings",
+          "post-prandial glycemic surge"
+        ],
+        "source": {
+          "text": "Sushruta Samhita",
+          "chapter": "Chikitsasthana 11",
+          "reference": "Prameha Pratishedha, Verse 10"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute hypoglycemia",
+      "pregnancy"
+    ],
+    "incompatible_combinations": []
+  },
+  {
+    "id": "herb_030",
+    "name": "Punarnavā",
+    "scientific_name": "Boerhavia diffusa Linn.",
+    "categories": [
+      "cardiovascular"
+    ],
+    "indications": [
+      {
+        "symptom": "fluid retention",
+        "features": [
+          "peripheral pedal edema",
+          "facial puffiness",
+          "urinary sluggishness"
+        ],
+        "source": {
+          "text": "Charaka Samhita",
+          "chapter": "Sutrasthana 4",
+          "reference": "Svedopaga Mahakashaya, Verse 16"
+        }
+      }
+    ],
+    "contraindications": [
+      "acute severe dehydration",
+      "electrolyte depletion hypotension"
+    ],
+    "incompatible_combinations": []
+  }
+]
